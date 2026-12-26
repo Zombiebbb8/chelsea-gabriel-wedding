@@ -1,0 +1,42 @@
+/* The shared sections: heavy bookish headlines, soft corners, and a hedge along the top of every dark one. */
+.nav-over:not(.scrolled) { background: none; color: var(--ground-ink); }
+.nav-over:not(.scrolled) .nav-rsvp { background: var(--ground-ink); color: var(--ground); }
+.nav-over:not(.scrolled) .lang { opacity: 1; }
+.nav-mono, .foot-names { font-weight: 900; letter-spacing: -.02em; }
+.btn, .chip { border-radius: 27px; letter-spacing: 0; font-weight: 700; font-size: 1rem; }
+.title { font-weight: 900; font-size: clamp(3rem, 7vw, 5.5rem); line-height: .92; letter-spacing: -.035em; }
+.title em { font-weight: 900; }
+.eyebrow { font-size: 1.125rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+body { font-size: 1.125rem; }
+.lede, .prose { font-family: var(--sans); }
+main :is(h3, .qa summary, .party-card strong), .guest-bar strong { font-weight: 900; letter-spacing: -.015em; }
+
+/* Blades of grass, cut from the section's own colour so it seems to grow up over the one above. */
+main > .night { position: relative; }
+main > .night:not(.night + .night, #hero + .night, .guest-bar + .night)::before, .foot::before { content: ''; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 46px; background: var(--night); pointer-events: none; z-index: 1;
+  --blades: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='46'%3E%3Cpath d='M0 46V34Q6 20 3 6Q14 20 14 36Q20 22 28 14Q26 26 28 38Q34 14 48 2Q42 20 46 38Q52 26 62 20Q58 30 62 38Q70 20 68 8Q80 22 80 38Q88 24 98 18Q94 28 96 38Q104 12 120 0Q112 20 116 38Q122 28 132 24Q128 32 132 38Q140 22 138 10Q150 24 150 38Q156 20 170 8Q164 24 168 38Q174 28 184 22Q180 32 184 38Q192 18 190 4Q204 20 202 38Q208 26 218 18Q214 28 218 38Q226 26 226 14Q238 26 240 34V46Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--blades) 0 100% / 240px 46px repeat-x; mask: var(--blades) 0 100% / 240px 46px repeat-x; }
+.foot { position: relative; border-top: 0; }
+
+main > .countdown { border-top: 0; }
+.count-num { font: 900 clamp(3.4rem, 13vw, 9rem)/.9 var(--script); letter-spacing: -.04em; font-variant-numeric: lining-nums tabular-nums; }
+.count-name { font-weight: 700; }
+
+.story-photos { min-height: 104vw; }
+.party-face { background: var(--paper-deep) var(--flower-1) 50% 32% / 76% no-repeat; border-radius: 50% 50% 14px 14px / 40% 40% 11px 11px; }
+.party-card:nth-child(2n) .party-face { background-image: var(--flower-2); }
+.party > :nth-child(2) .party-card:nth-child(odd) .party-face { background-image: var(--flower-3); }
+.party > :nth-child(2) .party-card:nth-child(even) .party-face { background-image: var(--flower-4); }
+.party-mono { align-self: end; padding-bottom: 16px; font: 900 1.6rem/1 var(--script); color: var(--ink); }
+.party-role { font-weight: 700; }
+.venue, .locked, .gift, .shot { border-radius: 24px; overflow: hidden; }
+.venue-map { filter: none; }
+.shot { margin-right: 18px; }
+.field input:not([type="radio"]), .field select, .field textarea, .choice { border-radius: 14px; }
+
+main > .rsvp { position: relative; isolation: isolate; overflow: hidden; background: var(--ground); padding-bottom: calc(var(--band) + 60px); }
+.rsvp .bed { z-index: -1; height: 560px; }
+.rsvp .wrap { max-width: 1060px; padding: clamp(36px, 6vw, 76px) clamp(24px, 5vw, 68px); border-radius: 32px; background: var(--paper); }
+.has-answered:not(.has-declined) main > .rsvp { padding-bottom: 380px; }
+@media (max-width: 599px) { main > .rsvp { padding-inline: 14px; } }
+@media (min-width: 900px) { .story-photos { min-height: 700px; } }

@@ -1,0 +1,54 @@
+/* The shared sections, dressed for a party: Danfo headlines, woven bands, stitched patches. */
+.nav-over:not(.scrolled) { background: none; color: var(--ground-ink); }
+.nav-over:not(.scrolled) .nav-rsvp { background: var(--ground-ink); color: var(--ground); }
+.nav-over:not(.scrolled) .lang { opacity: 1; }
+.title, .count-num { font-family: var(--script); font-weight: 400; letter-spacing: 0; }
+.title { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1; }
+.title em { font-style: normal; }
+.eyebrow { font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.btn { font-weight: 700; letter-spacing: 0; font-size: 1rem; }
+.btn-gold { background: var(--accent-light); }
+main :is(h3, .qa summary, .party-card strong), .guest-bar strong { font-weight: 700; letter-spacing: -.01em; }
+
+/* A length of cloth sewn along the top of each section. */
+main > section:not(#hero) { position: relative; }
+main > section:not(#hero, .rsvp)::before { content: ''; position: absolute; z-index: 1; inset: 0 0 auto; height: 28px; background: var(--dye-main) var(--band-2) 0 0 / auto 100% repeat-x; box-shadow: inset 0 5px 6px -5px rgb(0 0 0 / .5), inset 0 -5px 6px -5px rgb(0 0 0 / .5); }
+main > section:nth-of-type(even):not(#hero, .rsvp)::before { background-image: var(--band-1); }
+main > .night + .night::before, main > .rsvp + .night::before { background-image: var(--band-3) !important; }
+main > section:not(#hero, .story, .rsvp) { padding-top: calc(var(--band) + 28px) !important; }
+
+main > .countdown { border-top: 0; }
+.count { gap: clamp(8px, 2vw, 22px); }
+.count-unit { position: relative; flex: 0 1 190px; padding: clamp(18px, 3vw, 34px) 4px clamp(14px, 2vw, 24px); background: var(--ground); color: var(--ground-ink); }
+.count-unit::before { content: ''; position: absolute; inset: 5px; border: 2px dashed currentColor; opacity: .6; }
+.count-num { font-size: clamp(1.9rem, 7.4vw, 5rem); }
+.count-name { color: inherit; font-weight: 700; }
+
+.prose p:first-child { font-weight: 500; }
+.story-photos { border-bottom: 34px solid; border-image: var(--band-3) 0 0 100% 0 fill / 0 0 34px 0 / 0 repeat; }
+@media (min-width: 900px) { .story-photos { min-height: 720px; } }
+
+@media (max-width: 959px) { #colours .lede { margin-bottom: 32px; } }
+.wears { display: grid; gap: clamp(16px, 2vw, 24px); }
+.wear { display: grid; grid-template-columns: clamp(104px, 30vw, 210px) 1fr; background: var(--paper-alt); }
+.wear > div { padding: clamp(22px, 3vw, 38px); align-self: center; }
+.wear h3 { font-size: 1.375rem; line-height: 1.25; margin-bottom: 6px; }
+.wear-cloth { position: relative; min-height: 172px; }
+.wear-cloth .strips { grid-template: 100% / repeat(3, 1fr); }
+.wear:nth-child(2) .strips { direction: rtl; }
+.wear:nth-child(3) .strips i:nth-child(1) { background-image: var(--cloth-4); }
+.wear:nth-child(3) .strips i:nth-child(2) { background-image: var(--cloth-3); }
+
+.party-face { background: var(--cloth-2) 0 0 / 27% auto repeat-y, var(--ground); }
+.party-card:nth-child(even) .party-face { background-image: var(--cloth-3); }
+.party-mono { padding-left: 27%; font: 400 3.4rem/1 var(--script); color: var(--ground-ink); }
+
+.venue, .locked, .gift { border-width: 2px; }
+.venue-map { filter: none; }
+
+main > .rsvp { isolation: isolate; overflow: hidden; }
+.rsvp > .strips { z-index: -1; }
+.rsvp .wrap { max-width: 1080px; padding: clamp(40px, 6vw, 84px) clamp(20px, 5vw, 72px); background: var(--paper); box-shadow: 0 18px 44px rgb(0 0 0 / .4); outline: 2px dashed var(--ink); outline-offset: -12px; }
+.rsvp .head { margin-bottom: 24px; }
+.rsvp .btn-solid { background: var(--ink); color: var(--paper); }
+@media (max-width: 599px) { main > .rsvp { padding-inline: 12px; } .rsvp .wrap { padding-inline: 26px; } }

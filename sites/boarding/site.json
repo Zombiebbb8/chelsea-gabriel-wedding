@@ -1,0 +1,120 @@
+{
+  "slug": "boarding",
+  "design": "boarding",
+  "url": "https://boarding.rsvphub.cc",
+  "languages": [
+    "en"
+  ],
+  "couple": {
+    "first": "Zuri",
+    "second": "Kofi",
+    "monogram": "Z&K"
+  },
+  "event": {
+    "title": "Zuri & Kofi's Wedding",
+    "start": "2027-10-16T16:00:00+03:00",
+    "end": "2027-10-16T23:59:00+03:00",
+    "timezone": "Africa/Dar_es_Salaam",
+    "calendarNote": "Ceremony on the beach at 4:00 PM. Dinner under the palms to follow."
+  },
+  "venue": {
+    "name": null,
+    "address": null,
+    "city": "Zanzibar",
+    "country": "Tanzania",
+    "lat": -6.1659,
+    "lon": 39.2026,
+    "weather": true
+  },
+  "rsvp": {
+    "deadline": "2027-07-31",
+    "maxGuests": 4,
+    "meals": [
+      "No preference",
+      "Seafood",
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  "unlocks": {
+    "timeline": "2027-10-02",
+    "photos": "2027-10-16"
+  },
+  "access": null,
+  "sections": [
+    "hero",
+    "countdown",
+    "story",
+    "details",
+    "venue",
+    "gallery",
+    "party",
+    "rsvp",
+    "faq"
+  ],
+  "pages": [],
+  "illustration": null,
+  "images": {
+    "share": "share.jpg",
+    "icon": "icon.png",
+    "story": [
+      {
+        "src": "window.jpg",
+        "alt": "Illustration of an island seen through an aeroplane window"
+      },
+      {
+        "src": "dhow.jpg",
+        "alt": "Illustration of a sailing dhow at sunset"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "dhow.jpg",
+        "alt": "Illustration of a sailing dhow at sunset"
+      },
+      {
+        "src": "door.jpg",
+        "alt": "Illustration of a carved wooden door with brass studs"
+      },
+      {
+        "src": "window.jpg",
+        "alt": "Illustration of an island seen through an aeroplane window"
+      },
+      {
+        "src": "case.jpg",
+        "alt": "Illustration of an orange suitcase with a luggage tag"
+      }
+    ]
+  },
+  "effects": [],
+  "music": null,
+  "party": {
+    "bride": [
+      {
+        "name": "Neema Said",
+        "role": "moh"
+      },
+      {
+        "name": "Amina Yusuf",
+        "role": "bmaid"
+      }
+    ],
+    "groom": [
+      {
+        "name": "Kwame Mensah",
+        "role": "best"
+      },
+      {
+        "name": "Yaw Boateng",
+        "role": "gman"
+      }
+    ]
+  },
+  "gifts": [],
+  "attire": null,
+  "backend": null,
+  "admin": false,
+  "airport": {
+    "code": "ZNZ"
+  }
+}

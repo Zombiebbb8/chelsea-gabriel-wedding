@@ -1,0 +1,48 @@
+#gate { background: var(--night); }
+/* The shared sections as airport signs, luggage tags, postage stamps and one more boarding pass. */
+.nav-over:not(.scrolled) { background: none; color: var(--ground-ink); }
+.nav-over:not(.scrolled) .nav-rsvp { background: var(--ground-ink); color: #fff; }
+.nav-over:not(.scrolled) .lang { opacity: 1; }
+.nav-mono, .foot-names { font-weight: 900; letter-spacing: -.045em; }
+.btn, .chip { border-radius: 10px; letter-spacing: 0; font-weight: 800; font-size: 1rem; }
+.title { font-weight: 900; font-size: clamp(2.7rem, 6.2vw, 5rem); line-height: .98; letter-spacing: -.045em; }
+.title em { font-style: normal; font-weight: 900; }
+.eyebrow { font-size: 1.0625rem; font-weight: 600; letter-spacing: 0; text-transform: none; }
+main :is(h3, .qa summary, .party-card strong), .guest-bar strong { font-weight: 800; letter-spacing: -.02em; }
+.prose p:first-child { font-weight: 800; letter-spacing: -.025em; font-size: clamp(1.6rem, 2.4vw, 2.1rem); line-height: 1.2; }
+
+main > .countdown { border-top: 0; }
+.count { gap: clamp(8px, 1.6vw, 20px); }
+.count-num { position: relative; padding: .16em .14em .08em; font: 600 clamp(2.1rem, 9.4vw, 6.5rem)/1 'Overpass Mono', monospace; letter-spacing: -.02em; border-radius: .09em; color: var(--accent-light); background: linear-gradient(#2c3d5e 50%, #24344f 50%); }
+.count-num::after { content: ''; position: absolute; inset: 50% 0 auto; height: max(1px, .025em); background: var(--night); }
+.count-name { display: block; margin-top: 10px; }
+
+@media (min-width: 900px) { .story-photos { min-height: 700px; } }
+.facts { border: 0; display: grid; gap: 18px; }
+.fact { --notch: 11px; grid-template-columns: 40px minmax(0, 3fr) minmax(0, 5fr); padding: 26px 30px; border: 0; border-radius: 14px; --bite: transparent var(--notch), var(--paper) calc(var(--notch) + .5px);
+  background: radial-gradient(circle at 0 50%, var(--bite)) 0 0 / 51% 100% no-repeat, radial-gradient(circle at 100% 50%, var(--bite)) 100% 0 / 51% 100% no-repeat; }
+.fact p { padding-left: 20px; border-left: 3px dotted rgb(var(--ink-rgb) / .3); }
+@media (max-width: 560px) { .fact { grid-template-columns: 34px 1fr; } .fact p { padding: 0; border: 0; } }
+
+/* Luggage tags: clipped corners and a punched hole. */
+.party-face { --tag: var(--ground); background: radial-gradient(circle at 50% 11%, transparent 10px, var(--tag) 10.5px); clip-path: polygon(22% 0, 78% 0, 100% 17%, 100% 100%, 0 100%, 0 17%); }
+.party-card:nth-child(even) .party-face { --tag: var(--accent-light); }
+.party-mono { font: 900 4.2rem/1 var(--sans); letter-spacing: -.05em; color: var(--ink); }
+.party-role { font-weight: 600; }
+.venue, .locked, .gift { border-radius: 14px; overflow: hidden; }
+.venue-map { filter: none; }
+
+/* Postage stamps, with a perforated edge. */
+main > .gallery { background: var(--ground); color: var(--ground-ink); --mark: var(--primary-dark); }
+.shot { padding: 20px; margin-right: 22px; background: #fff; --hole: transparent 5px, #000 5.5px;
+  -webkit-mask: radial-gradient(circle at 50% 0, var(--hole)) 0 0 / 18px 51% repeat-x, radial-gradient(circle at 50% 100%, var(--hole)) 0 100% / 18px 51% repeat-x; mask: radial-gradient(circle at 50% 0, var(--hole)) 0 0 / 18px 51% repeat-x, radial-gradient(circle at 50% 100%, var(--hole)) 0 100% / 18px 51% repeat-x; }
+.shot img { transition: none; } .shot:hover img { transform: none; }
+
+main > .rsvp { position: relative; overflow: hidden; background: linear-gradient(174deg, var(--ground) 58%, var(--accent-light) 58.2% 64%, var(--accent) 64.2% 70%, var(--primary-dark) 70.2% 77%, var(--ground) 77.2%); }
+.rsvp .wrap { max-width: 1100px; padding: clamp(40px, 5vw, 72px) clamp(22px, 5vw, 64px); background: var(--paper); border-radius: 20px; box-shadow: 0 20px 44px rgb(var(--ink-rgb) / .22); }
+.field input:not([type="radio"]), .field select, .field textarea, .choice { border-radius: 10px; }
+@media (min-width: 960px) { .rsvp .split > :last-child { padding-left: clamp(24px, 4vw, 56px); border-left: 3px dotted rgb(var(--ink-rgb) / .35); } .rsvp .split { gap: clamp(24px, 4vw, 56px); } }
+@media (max-width: 599px) { main > .rsvp { padding-inline: 12px; } }
+.stamp { position: absolute; z-index: 1; right: max(26px, calc(50% - 500px)); top: calc(var(--band) + 14px); padding: 6px 16px 3px; font: 900 clamp(1.5rem, 5vw, 2.6rem)/1.1 var(--sans); letter-spacing: -.02em; color: var(--primary-dark); border: 5px solid; border-radius: 10px; opacity: 0; transform: rotate(-11deg) scale(2.4); pointer-events: none; }
+.has-answered:not(.has-declined) .stamp { opacity: .9; transform: rotate(-11deg); transition: transform .28s .5s cubic-bezier(.5, 0, .9, .5), opacity .1s .5s; }
+.has-answered:not(.has-declined) .rsvp .wrap { padding-top: clamp(96px, 9vw, 120px); }

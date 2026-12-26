@@ -1,0 +1,49 @@
+{
+  "slug": "owambe",
+  "design": "owambe",
+  "cloth": "shine",
+  "url": "https://owambe.rsvphub.cc",
+  "languages": ["en"],
+  "couple": { "first": "Bisola", "second": "Kunle", "monogram": "B & K" },
+  "event": {
+    "title": "Bisola & Kunle's Wedding",
+    "start": "2027-08-14T11:00:00+01:00",
+    "end": "2027-08-14T22:00:00+01:00",
+    "timezone": "Africa/Lagos",
+    "calendarNote": "Engagement at 11:00 AM. Reception and party to follow."
+  },
+  "venue": {
+    "name": null, "address": null, "city": "Lagos", "country": "Nigeria",
+    "lat": 6.4541, "lon": 3.3947, "weather": true
+  },
+  "rsvp": { "deadline": "2027-07-10", "maxGuests": 4, "meals": ["No preference", "Jollof rice", "Pounded yam", "Vegetarian"] },
+  "unlocks": { "timeline": "2027-07-31", "photos": "2027-08-14" },
+  "access": null,
+  "sections": ["hero", "countdown", "story", "colours", "details", "party", "venue", "gallery", "rsvp", "faq"],
+  "pages": [],
+  "illustration": null,
+  "images": {
+    "share": "share.jpg",
+    "icon": "icon.png",
+    "story": [
+      { "src": "couple.jpg", "focus": "50% 30%", "alt": "Illustration of a bride in a tall gele and a groom in a fila and agbada" },
+      { "src": "drum.jpg", "alt": "Illustration of a talking drum and its curved stick" }
+    ],
+    "gallery": [
+      { "src": "drum.jpg", "alt": "Illustration of a talking drum and its curved stick" },
+      { "src": "night.jpg", "alt": "Illustration of party tables under strings of lights" },
+      { "src": "couple.jpg", "focus": "50% 30%", "alt": "Illustration of a bride in a tall gele and a groom in a fila and agbada" },
+      { "src": "cloth.jpg", "alt": "Illustration of folded aso-oke with coral beads on top" }
+    ]
+  },
+  "effects": [],
+  "music": null,
+  "party": {
+    "bride": [{ "name": "Tola Bankole", "role": "moh" }, { "name": "Ngozi Eze", "role": "bmaid" }],
+    "groom": [{ "name": "Dapo Ige", "role": "best" }, { "name": "Femi Alade", "role": "gman" }]
+  },
+  "gifts": [],
+  "attire": null,
+  "backend": null,
+  "admin": false
+}

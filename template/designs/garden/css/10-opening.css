@@ -1,0 +1,50 @@
+/* A seed packet, then the flowers it grows into. */
+.seedbox { position: absolute; }
+.plot { position: fixed; inset: 0; z-index: 200; background: var(--ground); color: var(--ground-ink); }
+:root[data-stage="site"] .plot { opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
+.packet-open { position: absolute; inset: 0; width: 100%; display: grid; place-content: center; justify-items: center; gap: 30px; overflow: hidden; }
+.packet-open:focus-visible { outline-offset: -8px; outline-color: var(--ground-ink); }
+.packet { --w: min(300px, 74vw, 46svh); position: relative; display: grid; grid-template: 1fr auto auto / 100%; width: var(--w); aspect-ratio: 5 / 7.2; padding: 34px 18px 20px; background: var(--paper); color: var(--ink); text-align: center; box-shadow: 0 22px 44px rgb(0 0 0 / .24); transform: rotate(-3deg); transition: transform .55s cubic-bezier(.5, 0, .3, 1); }
+.packet-open:hover .packet { transform: rotate(0); }
+/* The folded, glued top of the packet. */
+.packet::before { content: ''; position: absolute; inset: 0 0 auto; height: 22px; background: var(--accent-dark); border-bottom: 2px dashed var(--paper); }
+.packet-art { display: flex; align-items: center; justify-content: center; margin: -12px -18px 14px; background: var(--ground); }
+.packet-art svg { width: 38%; overflow: visible; }
+.packet-art svg:nth-child(2) { width: 54%; order: 0; z-index: 1; margin-inline: -9%; }
+.packet-names { font: 900 min(2.9rem, (var(--w) - 40px) / (var(--longest) * .57))/.95 var(--script); letter-spacing: -.02em; white-space: nowrap; }
+.packet-names :is(span, i) { display: block; }
+.packet-names i { font-size: .6em; font-weight: 500; }
+.packet-note { margin-top: 14px; padding-top: 10px; border-top: 2px solid var(--ink); font-size: 1rem; line-height: 1.3; font-weight: 500; }
+.packet-tap { font-size: 1.125rem; font-weight: 700; }
+.seeds i { position: absolute; left: 50%; top: 42%; width: 9px; height: 13px; margin-left: -4px; border-radius: 50% 50% 50% 50% / 70% 70% 40% 40%; background: #4a2f1c; opacity: 0; }
+.sown .packet { transform: translateY(-12svh) rotate(158deg); animation: packet-away .4s .8s ease-in forwards; }
+.sown .packet-tap { opacity: 0; }
+.sown .seeds i { animation: seed-fall .62s calc(.36s + var(--late)) cubic-bezier(.5, .05, .9, .6) forwards; }
+@keyframes packet-away { to { transform: translateY(-95svh) rotate(190deg); } }
+@keyframes seed-fall { 0% { opacity: 1; transform: none; } 99% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), 62svh) rotate(240deg); } }
+
+main > .garden-hero { position: relative; min-height: 100svh; display: flex; flex-direction: column; align-items: center; text-align: center; padding: calc(var(--nav) + clamp(18px, 3.4svh, 44px)) 20px 0; overflow: hidden; background: var(--ground); color: var(--ground-ink); }
+.garden-hero > :not(.bed) { position: relative; z-index: 1; }
+.garden-families { max-width: 25ch; font-size: 1.1875rem; font-weight: 500; line-height: 1.4; text-wrap: balance; }
+.garden-names { margin: 14px 0 18px; font: 900 min(23vw, 7.6rem, 88vw / (var(--longest) * .58))/.86 var(--script); letter-spacing: -.035em; white-space: nowrap; }
+.garden-names :is(span, i) { display: block; }
+.garden-names i { font-weight: 500; font-size: .55em; line-height: 1; }
+.garden-when { font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
+.btn.garden-yes { margin-top: 20px; min-height: 54px; padding-inline: 34px; border-radius: 27px; background: var(--ground-ink); color: var(--ground); font-size: 1.125rem; }
+.garden-yes:hover { transform: translateY(-2px); }
+
+.bed { position: absolute; left: 0; bottom: -6px; width: 100%; height: min(58svh, 100svh - 330px); max-width: none; overflow: visible; pointer-events: none; }
+.stem { fill: none; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.leaf, .bloom { transform: scale(0); }
+.js[data-stage="site"] #hero .stem, .has-answered:not(.has-declined) .rsvp .stem { stroke-dashoffset: 0; transition: stroke-dashoffset 1.3s var(--w) cubic-bezier(.3, .1, .3, 1); }
+.js[data-stage="site"] #hero .leaf, .has-answered:not(.has-declined) .rsvp .leaf { transform: none; transition: transform .7s calc(var(--w) + .5s) var(--ease); }
+.js[data-stage="site"] #hero .bloom, .has-answered:not(.has-declined) .rsvp .bloom { transform: none; transition: transform .8s calc(var(--w) + 1s) cubic-bezier(.3, 1.5, .5, 1); }
+
+@media (min-width: 860px) {
+  #hero .bed { height: min(47svh, 470px); }
+  .garden-families { max-width: none; }
+  .garden-names { font-size: min(8.6rem, 21svh, 50vw / (var(--longest) * .58)); }
+}
+@media (min-width: 860px) and (max-height: 760px) { .garden-names :is(span, i) { display: inline; } .garden-names { font-size: min(7rem, 74vw / (var(--together) * .56)); } }
+
+.petal-drop { position: fixed; top: 0; z-index: 240; width: 20px; height: 26px; border-radius: 80% 10% 80% 10%; pointer-events: none; }

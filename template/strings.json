@@ -1,0 +1,488 @@
+{
+  "nav": {
+    "rsvp": {
+      "en": "RSVP",
+      "ig": "RSVP",
+      "yo": "RSVP"
+    },
+    "explore": {
+      "en": "Explore",
+      "ig": "Chọpụta",
+      "yo": "Ṣàwárí"
+    },
+    "story": {
+      "en": "Our Story",
+      "ig": "Akụkọ Anyị",
+      "yo": "Ìtàn Wa"
+    },
+    "party": {
+      "en": "Wedding Party",
+      "ig": "Ndị Enyi Agbamakwụkwọ",
+      "yo": "Ẹgbẹ́ Ìgbéyàwó"
+    },
+    "details": {
+      "en": "Details",
+      "ig": "Nkọwa",
+      "yo": "Àlàyé"
+    },
+    "attire": {
+      "en": "Dress Code",
+      "ig": "Uwe",
+      "yo": "Aṣọ"
+    },
+    "venue": {
+      "en": "Venue",
+      "ig": "Ebe ọzọ",
+      "yo": "Ibi"
+    },
+    "travel": {
+      "en": "Travel",
+      "ig": "Njem",
+      "yo": "Ìrìnàjò"
+    },
+    "timeline": {
+      "en": "Timeline",
+      "ig": "Usoro Oge",
+      "yo": "Àkókò"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "ig": "Foto Ememe",
+      "yo": "Àwòrán Àyẹyẹ"
+    },
+    "photos": {
+      "en": "Photos",
+      "ig": "Foto",
+      "yo": "Àwòrán"
+    },
+    "faq": {
+      "en": "FAQ",
+      "ig": "Ajụjụ",
+      "yo": "FAQ"
+    },
+    "gifts": {
+      "en": "Gifts",
+      "ig": "Onyinye",
+      "yo": "Ẹbùn"
+    }
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "You have received a private invitation",
+      "ig": "Ọ nyefere gị nkwado nzuzo",
+      "yo": "A fi ìwé ìdásílẹ̀ àkọ́kọ́ fún ọ"
+    },
+    "tap": {
+      "en": "Tap to open",
+      "ig": "Pịa ịmeghe",
+      "yo": "Tẹ láti ṣí"
+    },
+    "invitation": {
+      "en": "Wedding Invitation",
+      "ig": "Nkwado Alụmdi",
+      "yo": "Ìdásílẹ̀ Ìgbéyàwó"
+    }
+  },
+  "music": {
+    "play": {
+      "en": "Play the music",
+      "ig": "Kpọọ egwu",
+      "yo": "Tẹ orin"
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Together with their families",
+      "ig": "Ọnụ na ezinụlọ ha",
+      "yo": "Papọ̀ pẹ̀lú ìdílé wọn"
+    },
+    "cta": {
+      "en": "RSVP Now",
+      "ig": "Zaa Ugbu a",
+      "yo": "Fèsì Báyìí"
+    }
+  },
+  "countdown": {
+    "days": {
+      "en": "Days",
+      "ig": "Ụbọchị",
+      "yo": "Ọjọ́"
+    },
+    "hours": {
+      "en": "Hours",
+      "ig": "Elekere",
+      "yo": "Wákàtí"
+    },
+    "minutes": {
+      "en": "Minutes",
+      "ig": "Nkeji",
+      "yo": "Ìṣẹ́jú"
+    },
+    "seconds": {
+      "en": "Seconds",
+      "ig": "Sekọnd",
+      "yo": "Ìṣẹ́jú àáyá"
+    }
+  },
+  "story": {
+    "eyebrow": {
+      "en": "Our Story",
+      "ig": "Akụkọ Anyị",
+      "yo": "Ìtàn Wa"
+    },
+    "title": {
+      "en": "How it all <em>began</em>",
+      "ig": "Otu ọ si <em>amalite</em>",
+      "yo": "Bí gbogbo rẹ̀ ṣe <em>bẹ̀rẹ̀</em>"
+    }
+  },
+  "party": {
+    "eyebrow": {
+      "en": "Standing With Us",
+      "ig": "Ndị Guzo N'akụkụ Anyị",
+      "yo": "Àwọn Tó Dúró Tì Wá"
+    },
+    "title": {
+      "en": "Our <em>wedding party</em>",
+      "ig": "Ndị Enyi <em>Agbamakwụkwọ</em> Anyị",
+      "yo": "Ẹgbẹ́ <em>Ìgbéyàwó</em> Wa"
+    },
+    "roles": {
+      "moh": {
+        "en": "Maid of Honour",
+        "ig": "Onye Isi Ndị Inyom",
+        "yo": "Olórí Ẹgbẹ́ Ìyàwó"
+      },
+      "best": {
+        "en": "Best Man",
+        "ig": "Onye Isi Ndị Ikom",
+        "yo": "Olórí Ẹgbẹ́ Ọkọ"
+      },
+      "bmaid": {
+        "en": "Bridesmaid",
+        "ig": "Onye Inyom Nwunye",
+        "yo": "Ọmọge Ìyàwó"
+      },
+      "gman": {
+        "en": "Groomsman",
+        "ig": "Onye Ikom Dị",
+        "yo": "Ọmọkùnrin Ọkọ"
+      }
+    },
+    "sides": {
+      "bride": {
+        "en": "Bride's Side",
+        "ig": "Akụkụ Nwunye",
+        "yo": "Ẹ̀gbẹ́ Ìyàwó"
+      },
+      "groom": {
+        "en": "Groom's Side",
+        "ig": "Akụkụ Dị",
+        "yo": "Ẹ̀gbẹ́ Ọkọ"
+      }
+    }
+  },
+  "details": {
+    "eyebrow": {
+      "en": "Ceremony &amp; Reception",
+      "ig": "Ememe na Nnabata",
+      "yo": "Àyẹyẹ àti Àpéjọ"
+    },
+    "title": {
+      "en": "The <em>Details</em>",
+      "ig": "<em>Nkọwa</em>",
+      "yo": "Àwọn <em>Àlàyé</em>"
+    },
+    "date": {
+      "en": "Date",
+      "ig": "Ụbọchị",
+      "yo": "Ọjọ́"
+    },
+    "location": {
+      "en": "Location",
+      "ig": "Ebe",
+      "yo": "Ibi"
+    },
+    "reception": {
+      "en": "Reception",
+      "ig": "Nnabata",
+      "yo": "Àpéjọ"
+    }
+  },
+  "venue": {
+    "eyebrow": {
+      "en": "Where to find us",
+      "ig": "Ebe ọ ga-eme",
+      "yo": "Ibi láti rí wa"
+    },
+    "title": {
+      "en": "The <em>Venue</em>",
+      "ig": "<em>Ebe Ememe</em>",
+      "yo": "Ibi <em>Àyẹyẹ</em>"
+    },
+    "maps": {
+      "en": "Open in Google Maps",
+      "ig": "Mepee na Google Maps",
+      "yo": "Ṣí ní Google Maps"
+    },
+    "weather": "Right now in {city}"
+  },
+  "timeline": {
+    "eyebrow": {
+      "en": "The Day",
+      "ig": "Ụbọchị Ememe",
+      "yo": "Ọjọ́ Àyẹyẹ"
+    },
+    "title": {
+      "en": "Day <em>Timeline</em>",
+      "ig": "<em>Usoro</em> Ụbọchị",
+      "yo": "Ìgbésẹ̀ <em>Ọjọ́</em>"
+    },
+    "lockedTitle": "Day Timeline",
+    "locked": "Opens {timelineDate}",
+    "lockedText": "The full programme will be shared with confirmed guests closer to the day. RSVP to receive your private access link."
+  },
+  "gallery": {
+    "eyebrow": {
+      "en": "Memories",
+      "ig": "Ebere",
+      "yo": "Ìrántí"
+    },
+    "title": {
+      "en": "Our <em>Gallery</em>",
+      "ig": "<em>Nnomi</em> Anyị",
+      "yo": "<em>Àwòrán</em> Wa"
+    }
+  },
+  "rsvp": {
+    "deadline": {
+      "en": "Kindly reply by {rsvpDeadline}",
+      "ig": "Zaa tupu {rsvpDeadline}",
+      "yo": "Jọ̀wọ́ dáhùn kí {rsvpDeadline} tó dé"
+    },
+    "title": {
+      "en": "Will you <em>join us?</em>",
+      "ig": "Ị ga-<em>abanye</em> anyị?",
+      "yo": "Ṣé ìwọ yóò <em>darapọ̀ mọ́ wa?</em>"
+    },
+    "intro": {
+      "en": "We would be deeply honoured by your presence. Please confirm your attendance below.",
+      "ig": "Anyị ga-anya obi uto ma ọ bụrụ na ị bịa. Kwado nnọọ gị n'okpuru.",
+      "yo": "Ìwà rẹ yóò jẹ́ ọlá ńlá fún wa. Jọ̀wọ́ jẹ̀rìí sí ìwọ yóò wà nísàlẹ̀."
+    },
+    "first": {
+      "en": "First Name",
+      "ig": "Aha Mbụ",
+      "yo": "Orúkọ Àkọ́kọ́"
+    },
+    "last": {
+      "en": "Last Name",
+      "ig": "Aha Ikpeazụ",
+      "yo": "Orúkọ Ìdílé"
+    },
+    "email": {
+      "en": "Email Address",
+      "ig": "Adreesị Email",
+      "yo": "Àdírẹ́ẹ̀sì Ẹlẹ́ktrọ́nìkì"
+    },
+    "attendance": {
+      "en": "Attendance",
+      "ig": "Ọnọdụ",
+      "yo": "Ìjókòó"
+    },
+    "yes": {
+      "en": "Joyfully accepts",
+      "ig": "Na-anabata n'obi ọchị",
+      "yo": "Gbàfẹ́ pẹ̀lú ayọ̀"
+    },
+    "no": {
+      "en": "Regretfully declines",
+      "ig": "Na-ajụ n'ọnụ aghara",
+      "yo": "Kọ̀ pẹ̀lú ìdínwó"
+    },
+    "guests": {
+      "en": "Number of Guests",
+      "ig": "Ọnụọgụ ndị ọbịa",
+      "yo": "Iye Àwọn Àlejò"
+    },
+    "meal": {
+      "en": "Meal Preference",
+      "ig": "Nhọrọ Nri",
+      "yo": "Yíyan Oúnjẹ"
+    },
+    "song": {
+      "en": "Song Request for the DJ (optional)",
+      "ig": "Arịọ Abụ maka DJ (nhọrọ)",
+      "yo": "Ìbéèrè Orin fún DJ (àṣàyàn)"
+    },
+    "message": {
+      "en": "A message for the couple",
+      "ig": "Ozi nye di na nwunye",
+      "yo": "Ìfọ̀rọ̀wánilẹ̀nu sí tọkọtaya"
+    },
+    "submit": {
+      "en": "Confirm My Attendance",
+      "ig": "Kwado Ịbịa M",
+      "yo": "Jẹ̀rìí sí Ìwà Mi"
+    },
+    "share": {
+      "en": "Share",
+      "ig": "Keta",
+      "yo": "Pín"
+    },
+    "thanks": {
+      "en": "Thank you",
+      "ig": "Daalụ",
+      "yo": "E dúpẹ́"
+    },
+    "received": {
+      "en": "Your RSVP has been received. We cannot wait to celebrate with you.",
+      "ig": "Anabatara RSVP gị. Anyị na-atọ ụtọ ibido ememe na gị.",
+      "yo": "A ti gba RSVP rẹ. A kò lè dúró láti ṣe àyẹyẹ pẹ̀lú rẹ."
+    },
+    "declined": {
+      "en": "Thank you for letting us know. We will miss you on the day."
+    },
+    "phone": {
+      "en": "Phone Number (optional)",
+      "ig": "Nọmba Ekwentị (nhọrọ)",
+      "yo": "Nọ́mbà Fóònù (àṣàyàn)"
+    },
+    "exampleEyebrow": "Example invitation",
+    "example": "This is what your guests see. It's only an example, so nothing was sent.",
+    "doneEyebrow": {
+      "en": "Response received",
+      "ig": "Anatala azịza gị",
+      "yo": "A ti gba ìdáhùn rẹ"
+    },
+    "doneTitle": {
+      "en": "Thank <em>you!</em>",
+      "ig": "Daalụ <em>nke ukwuu!</em>",
+      "yo": "Ẹ <em>ṣeun!</em>"
+    },
+    "calendar": "Add to calendar"
+  },
+  "photos": {
+    "eyebrow": {
+      "en": "After the Wedding",
+      "ig": "Mgbe agbamakwụkwọ gasịrị",
+      "yo": "Lẹ́yìn Ìgbéyàwó"
+    },
+    "title": {
+      "en": "Share Your <em>Photos</em>",
+      "ig": "Kere <em>Foto</em> Gị",
+      "yo": "Pín <em>Àwọn Fọ́tò</em> Rẹ"
+    },
+    "lockedTitle": "Share Your Photos",
+    "locked": "Opens {photosDate}",
+    "lockedText": "This page opens on the day of the celebration, so you can share your photos with us. RSVP to receive your private access link."
+  },
+  "attire": {
+    "eyebrow": {
+      "en": "Attire",
+      "ig": "Akwa Ịyi",
+      "yo": "Aṣọ"
+    },
+    "title": {
+      "en": "Traditional <em>Attire</em>",
+      "ig": "Akwa Ọdịnala <em>Nigerian</em>",
+      "yo": "Aṣọ <em>Ìbílẹ̀</em>"
+    },
+    "lockedTitle": {
+      "en": "Attire &amp; Aso-Ebi",
+      "ig": "Akwa na Aso-Ebi",
+      "yo": "Aṣọ àti Aso-Ebi"
+    },
+    "locked": {
+      "en": "Shared with confirmed guests",
+      "ig": "Ekekọrịtara ya na ndị ọbịa kwadoro",
+      "yo": "A ó pín pẹ̀lú àwọn àlejò tí wọ́n jẹ́rìí"
+    },
+    "lockedText": {
+      "en": "RSVP to receive your private access link — confirmed guests will be the first to know.",
+      "ig": "Zaa ka ị nweta njikọ nzuzo gị — ndị ọbịa kwadoro ga-ebu ụzọ mara.",
+      "yo": "Fèsì láti gba ọ̀nà àbáwọlé aládàáni rẹ — àwọn àlejò tí wọ́n jẹ́rìí ni yóò kọ́kọ́ mọ̀."
+    },
+    "lockedCta": {
+      "en": "Complete My RSVP",
+      "ig": "Mezuo RSVP m",
+      "yo": "Parí RSVP mi"
+    }
+  },
+  "travel": {
+    "eyebrow": {
+      "en": "Getting Here",
+      "ig": "Ịbịa Ebe A",
+      "yo": "Bí o ṣe wà níbí"
+    },
+    "title": {
+      "en": "Travel &amp; <em>Stay</em>",
+      "ig": "Njem na <em>Obibi</em>",
+      "yo": "Ìrìnàjò àti <em>Ibùgbé</em>"
+    },
+    "lockedTitle": "Hotels &amp; Travel",
+    "locked": {
+      "en": "Shared with confirmed guests",
+      "ig": "Ekekọrịtara ya na ndị ọbịa kwadoro",
+      "yo": "A ó pín pẹ̀lú àwọn àlejò tí wọ́n jẹ́rìí"
+    },
+    "lockedText": "Places to stay, flight routes and local tips are shared with confirmed guests. RSVP to receive your private access link.",
+    "lockedCta": {
+      "en": "Complete My RSVP",
+      "ig": "Mezuo RSVP m",
+      "yo": "Parí RSVP mi"
+    }
+  },
+  "gifts": {
+    "eyebrow": {
+      "en": "Wedding Gifts",
+      "ig": "Onyinye Alụmdi",
+      "yo": "Ẹbùn Ìgbéyàwó"
+    },
+    "title": {
+      "en": "Bless the <em>Couple</em>",
+      "ig": "Gozie <em>Di na Nwunye</em>",
+      "yo": "Jẹ kí <em>Tọkọtaya</em> Rere"
+    },
+    "noteRegistry": {
+      "en": "Your presence is the greatest gift of all. If you wish to bless us further, a cash gift, a transfer, or something from our registry is warmly appreciated.",
+      "ig": "Ịbịa gị bụ onyinye kachasị mma. Ọ bụrụ na ị chọọ ịgọzi anyị ọzọ, a na-anabata onyinye ego maọbụ ihe si na ndepụta anyị.",
+      "yo": "Ìwà rẹ jẹ́ ẹbùn tó tóbi jùlọ. Tí ó bá fẹ́ sì jẹ kí wa rere, ẹbùn owó, gbígbe owó, tàbí nǹkan láti inú àkọsílẹ̀ wa ni a ń gbàdúrà."
+    },
+    "registryText": {
+      "en": "Browse a few things that would help us build our new home together.",
+      "ig": "Lelee ihe ụfọdụ ga-enyere anyị aka iwu ụlọ ọhụrụ anyị.",
+      "yo": "Wo àwọn nǹkan tí yóò ràn wá lọ́wọ́ láti kọ́ ilé wa tuntun."
+    },
+    "registryLink": {
+      "en": "View Registry →",
+      "ig": "Lelee Ndepụta →",
+      "yo": "Wo Àkọsílẹ̀ →"
+    },
+    "note": {
+      "en": "Your presence is the greatest gift of all. If you wish to bless us further, a cash gift or a transfer is warmly appreciated.",
+      "ig": "Ịbịa gị bụ onyinye kachasị mma. Ọ bụrụ na ị chọọ ịgọzi anyị ọzọ, a na-anabata onyinye ego.",
+      "yo": "Ìwà rẹ jẹ́ ẹbùn tó tóbi jùlọ. Tí ó bá fẹ́ sì jẹ kí wa rere, ẹbùn owó tàbí gbígbe owó ni a ń gbàdúrà."
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions &amp; Answers",
+    "title": "Frequently <em>Asked</em>"
+  },
+  "gate": {
+    "title": "Enter your invitation code",
+    "placeholder": "Invitation code",
+    "error": "That code is not right. Please try again.",
+    "submit": "Enter"
+  },
+  "credit": {
+    "by": "Invitation by RSVPhub",
+    "create": "Create yours",
+    "love": "Love this invitation?",
+    "get": "Get one for your own event"
+  },
+  "footer": {
+    "qr": "Scan to share this invitation",
+    "download": "Download QR code"
+  }
+}

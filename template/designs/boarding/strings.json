@@ -1,0 +1,13 @@
+{
+  "intro": {
+    "title": "Boarding pass", "tap": "Tap to tear and board",
+    "fromCode": "YOU", "from": "Wherever you are",
+    "passenger": "Passenger", "guest": "Our dear guest", "date": "Date", "time": "Time", "seat": "Seat", "seatValue": "Saved for you"
+  },
+  "hero": {
+    "eyebrow": "Now boarding for the wedding of", "cta": "Confirm my seat",
+    "to": "To", "date": "Date", "time": "Time", "status": "Status", "statusValue": "On time"
+  },
+  "countdown": { "label": "Departing in" },
+  "rsvp": { "stamp": "Confirmed" }
+}

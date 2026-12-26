@@ -1,0 +1,52 @@
+{
+  "place": {
+    "full": "{city}, {country}",
+    "short": "{city} · {country}"
+  },
+  "story": {
+    "p1": "Row 22. He had the window, and she wanted it.",
+    "p2": "The flight from Accra to Nairobi takes five and a half hours. They swapped seats after ten minutes and talked through the other five.",
+    "p3": "Three years and a great many airports later, they are asking everyone they love onto a plane."
+  },
+  "details": {
+    "title": "Your <em>itinerary</em>",
+    "date": "Depart",
+    "dateBody": "Saturday<br>October 16, 2027<br>Arrive by 3:30 PM",
+    "location": "Arrive",
+    "locationBody": "A beach on the east coast of Zanzibar<br>Name to follow",
+    "reception": "On board",
+    "receptionBody": "Sundowners at 5:30 PM<br>Dinner under the palms at 7:00 PM"
+  },
+  "venue": {
+    "title": "Destination: <em>Zanzibar</em>",
+    "blurb": "Fly into Abeid Amani Karume International, then it is about an hour by road to the coast.",
+    "region": "East coast, Unguja island",
+    "times": "Ceremony at 4:00 PM · Dinner at 7:00 PM"
+  },
+  "gallery": {
+    "eyebrow": "Postcards",
+    "title": "Wish you were <em>here</em>"
+  },
+  "party": {
+    "eyebrow": "Travelling with us",
+    "title": "The <em>crew</em>"
+  },
+  "rsvp": {
+    "title": "Check <em>in</em>",
+    "intro": "Tell us who is travelling with you and we will hold the seats."
+  },
+  "questions": [
+    {
+      "q": "Do I need a visa?",
+      "a": "Most visitors to Tanzania do. Check the rules for your passport before you book, and apply early."
+    },
+    {
+      "q": "What should I pack?",
+      "a": "Linen, sandals and something warm for the plane. The ceremony is on sand."
+    },
+    {
+      "q": "How long should I stay?",
+      "a": "As long as you can. We will be there all week and would love the company."
+    }
+  ]
+}

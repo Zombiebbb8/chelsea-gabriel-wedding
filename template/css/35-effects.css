@@ -1,0 +1,33 @@
+/* Decorative layers. Each exists only when site.json lists it under "effects". */
+.petals, .sparkles { position: fixed; inset: 0; z-index: 80; overflow: hidden; pointer-events: none; }
+:root:not([data-stage="site"]) .petals { z-index: 202; }
+.petals i { position: absolute; top: -28px; aspect-ratio: 3 / 4; border-radius: 80% 0 80% 0; background: linear-gradient(135deg, var(--primary-pale), var(--primary-light)); opacity: 0; animation: petal-fall linear infinite; }
+@keyframes petal-fall {
+  8% { opacity: .6; }
+  85% { opacity: .45; }
+  100% { opacity: 0; transform: translate(var(--drift), 108vh) rotate(var(--turn)); }
+}
+
+/* Behind the words, in front of the section's background. */
+main > .night { position: relative; isolation: isolate; }
+.fireflies { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.fireflies i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: var(--accent-light); box-shadow: 0 0 8px 1px rgb(var(--accent-light-rgb) / .6), 0 0 18px 3px rgb(var(--accent-light-rgb) / .25); opacity: .2; animation: firefly 8s ease-in-out infinite alternate paused; }
+.fireflies.awake i { animation-play-state: running; }
+@keyframes firefly {
+  25% { opacity: .9; }
+  50% { opacity: .3; transform: translate(34px, -44px) scale(1.2); }
+  75% { opacity: .95; }
+  100% { opacity: .2; transform: translate(-24px, 32px) scale(.8); }
+}
+
+.sparkles { z-index: 260; }
+.sparkles i { position: absolute; left: -2px; top: -2px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 7px rgb(var(--accent-rgb) / .7); opacity: 0; }
+
+.grain { position: fixed; inset: -96px; z-index: 81; pointer-events: none; opacity: .04; animation: grain .9s steps(1) infinite; }
+@keyframes grain {
+  17% { transform: translate(-52px, 31px); }
+  34% { transform: translate(44px, -67px); }
+  51% { transform: translate(-79px, -38px); }
+  68% { transform: translate(63px, 72px); }
+  85% { transform: translate(-21px, 86px); }
+}

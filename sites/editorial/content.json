@@ -1,0 +1,50 @@
+{
+  "place": {
+    "full": "{city}, {country}",
+    "short": "{city} · {country}"
+  },
+  "story": {
+    "p1": "They met arguing over the last seat at a show neither was invited to.",
+    "p2": "Ada cuts patterns. Luca takes pictures of the people who wear them. For a season they saw each other only at work, always from opposite ends of the same runway.",
+    "p3": "In March he asked her to hold still for one more photograph. When she looked up from the lens he was on one knee."
+  },
+  "details": {
+    "date": "The date",
+    "dateBody": "Saturday<br>September 18, 2027<br>Doors at 3:30 PM",
+    "location": "The place",
+    "locationBody": "A palazzo courtyard in Milan<br>Address to follow",
+    "reception": "The party",
+    "receptionBody": "Aperitivo at 5:00 PM<br>Dinner at 7:30 PM<br>Dancing until midnight"
+  },
+  "venue": {
+    "title": "Meet us in <em>Milan</em>",
+    "blurb": "The courtyard is ten minutes from the Duomo on foot. Wear shoes that forgive cobbles.",
+    "region": "City centre",
+    "times": "Ceremony at 4:00 PM · Dinner at 7:30 PM"
+  },
+  "gallery": {
+    "eyebrow": "Pictures",
+    "title": "The <em>portfolio</em>"
+  },
+  "party": {
+    "title": "The <em>people</em>"
+  },
+  "rsvp": {
+    "title": "Count <em>me in</em>",
+    "intro": "Fill in the card. No stamp needed."
+  },
+  "questions": [
+    {
+      "q": "What is the dress code?",
+      "a": "Black tie, with one red thing."
+    },
+    {
+      "q": "Can I take photographs?",
+      "a": "Please do, after the ceremony. During it, Luca's friends have promised to put theirs down too."
+    },
+    {
+      "q": "Where should I stay?",
+      "a": "Brera and Porta Venezia are both an easy walk away. Book early, as fashion week starts days later."
+    }
+  ]
+}

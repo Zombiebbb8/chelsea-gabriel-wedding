@@ -1,0 +1,37 @@
+{
+  "place": { "full": "{city}, {country}", "short": "{city} · {country}" },
+  "hero": { "eyebrow": "The Adebayo and Okoro families invite you to the wedding of" },
+  "countdown": { "label": "Days until we dance" },
+  "story": {
+    "p1": "They met at someone else's wedding, reaching for the last plate of small chops.",
+    "p2": "Kunle let her have it. Bisola shared it anyway, and they have been splitting everything since.",
+    "p3": "Now it's their turn to feed everyone."
+  },
+  "colours": { "intro": "Come dressed in {colours}. Here is who wears what." },
+  "dress": [
+    { "who": "The bride's family", "wear": "Marigold gele or fila, with plum lace." },
+    { "who": "The groom's family", "wear": "Plum gele or fila, with cream lace." },
+    { "who": "Friends of the couple", "wear": "Anything in the colours of the day." }
+  ],
+  "details": {
+    "date": "The day",
+    "dateBody": "Saturday<br>August 14, 2027<br>Guests arrive from 10:00 AM",
+    "location": "The place",
+    "locationBody": "Lagos, Nigeria<br>Venue to be announced",
+    "reception": "The party",
+    "receptionBody": "Engagement at 11:00 AM<br>Reception at 2:00 PM<br>Dancing until 10:00 PM"
+  },
+  "venue": {
+    "title": "See you in <em>Lagos</em>",
+    "blurb": "Leave early. Traffic is a guest at every Lagos wedding.",
+    "region": "On the island",
+    "times": "Engagement at 11:00 AM · Reception at 2:00 PM"
+  },
+  "gallery": { "eyebrow": "Party pictures", "title": "The <em>gallery</em>" },
+  "rsvp": { "title": "Are you <em>coming?</em>", "intro": "Tell us how many of you to expect, so nobody goes home hungry." },
+  "questions": [
+    { "q": "Can I bring someone?", "a": "Yes. Choose the number of guests when you reply, so we can save enough seats." },
+    { "q": "Do I have to wear the colours of the day?", "a": "We would love it, but come as you are. You are welcome either way." },
+    { "q": "Can we spray the couple?", "a": "Of course. There will be someone at the hall to change your notes." }
+  ]
+}

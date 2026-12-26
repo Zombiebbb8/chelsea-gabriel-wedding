@@ -1,0 +1,38 @@
+.nav { position: fixed; inset: 0 0 auto; z-index: 100; height: var(--nav); padding: 0 var(--gutter); display: flex; align-items: center; gap: clamp(8px, 1.6vw, 20px); background: var(--paper); color: var(--ink); box-shadow: 0 1px var(--line); transition: background .3s, color .3s, box-shadow .3s; }
+/* Over the hero photo the bar is clear until the visitor scrolls. */
+.nav-over:not(.scrolled) { background: linear-gradient(rgb(var(--night-rgb) / .72), transparent); color: var(--paper); box-shadow: none; }
+.nav-mono { font: 400 1.75rem/1 var(--script); text-decoration: none; margin-right: auto; white-space: nowrap; }
+.langs { display: flex; }
+.lang { min-width: 34px; height: 44px; font-size: .8125rem; font-weight: 500; letter-spacing: .06em; opacity: .72; }
+.lang:hover { opacity: 1; }
+.lang[aria-pressed="true"] { opacity: 1; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 7px; }
+.menu { position: relative; }
+.menu-btn { display: flex; align-items: center; gap: 6px; height: 44px; padding: 0 6px 0 10px; font-size: .875rem; font-weight: 500; letter-spacing: .04em; white-space: nowrap; }
+.menu-btn .icon { width: 18px; height: 18px; transition: transform .25s; }
+.menu.open .menu-btn .icon { transform: rotate(180deg); }
+.menu-list { position: absolute; right: 0; top: calc(100% + 11px); width: 236px; max-height: calc(100svh - var(--nav) - 16px); overflow-y: auto; display: grid; padding: 8px 0; background: var(--paper); color: var(--ink); border: 1px solid rgb(var(--primary-rgb) / .24); border-radius: 2px; box-shadow: 0 24px 60px rgb(var(--night-rgb) / .22); visibility: hidden; opacity: 0; transform: translateY(-6px); transition: opacity .2s, transform .2s, visibility .2s; }
+.menu.open .menu-list { visibility: visible; opacity: 1; transform: none; }
+.menu-list a { padding: 10px 20px; font-size: .9375rem; text-decoration: none; }
+.menu-list a:hover, .menu-list a[data-active], .menu-list a[aria-current] { background: var(--paper-alt); }
+.menu-list a[data-active], .menu-list a[aria-current] { box-shadow: inset 2px 0 var(--accent); font-weight: 500; }
+.nav-rsvp { min-height: 42px; padding: 8px 22px; }
+.nav-over:not(.scrolled) .nav-rsvp { background: var(--paper); color: var(--night); }
+@media (max-width: 560px) {
+  .nav { --nav: 60px; padding: 0 14px; gap: 2px; }
+  .nav-mono { font-size: 1.5rem; }
+  .lang { min-width: 30px; }
+  .nav-rsvp { padding: 8px 14px; margin-left: 4px; }
+}
+
+.guest-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 32px; padding: 14px var(--gutter); background: var(--primary-dark); color: var(--paper); font-size: .9375rem; }
+.guest-bar strong { font: 500 1.2rem/1.2 var(--serif); margin-right: 10px; }
+.guest-bar .btn { min-height: 40px; padding: 8px 18px; }
+.page-attire .guest-bar, .page-travel .guest-bar, .page-gifts .guest-bar { padding-top: calc(var(--nav) + 14px); }
+.guest-bar:not([hidden]) + .page-top { padding-top: clamp(56px, 8vw, 104px) !important; }
+
+.music { position: fixed; right: 18px; bottom: 18px; z-index: 90; display: flex; align-items: center; height: 48px; padding: 0 12px; background: var(--night); color: var(--accent-light); border: 1px solid rgb(var(--accent-rgb) / .5); border-radius: 24px; }
+.music-label { font-size: .875rem; padding: 0 8px 0 6px; }
+.music[aria-pressed="false"] .music-pause, .music[aria-pressed="true"] .music-play { display: none; }
+/* The words only show at the top of the page, so they never sit over the form. */
+.music[aria-pressed="true"] .music-label, body:has(.nav.scrolled) .music-label, body:not(.page-home) .music-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:root:not([data-stage="site"]) .music { display: none; }

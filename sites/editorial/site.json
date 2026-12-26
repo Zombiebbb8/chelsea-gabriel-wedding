@@ -1,0 +1,124 @@
+{
+  "slug": "editorial",
+  "design": "editorial",
+  "url": "https://editorial.rsvphub.cc",
+  "languages": [
+    "en"
+  ],
+  "couple": {
+    "first": "Ada",
+    "second": "Luca",
+    "monogram": "A&L"
+  },
+  "event": {
+    "title": "Ada & Luca's Wedding",
+    "start": "2027-09-18T16:00:00+02:00",
+    "end": "2027-09-19T00:00:00+02:00",
+    "timezone": "Europe/Rome",
+    "calendarNote": "Ceremony at 4:00 PM. Aperitivo, dinner and dancing to follow."
+  },
+  "venue": {
+    "name": null,
+    "address": null,
+    "city": "Milan",
+    "country": "Italy",
+    "lat": 45.4642,
+    "lon": 9.19,
+    "weather": true
+  },
+  "rsvp": {
+    "deadline": "2027-08-01",
+    "maxGuests": 2,
+    "meals": [
+      "No preference",
+      "Fish",
+      "Vegetarian",
+      "Vegan"
+    ]
+  },
+  "unlocks": {
+    "timeline": "2027-09-04",
+    "photos": "2027-09-18"
+  },
+  "access": null,
+  "sections": [
+    "hero",
+    "countdown",
+    "story",
+    "details",
+    "gallery",
+    "party",
+    "venue",
+    "rsvp",
+    "faq"
+  ],
+  "pages": [],
+  "illustration": null,
+  "images": {
+    "hero": {
+      "src": "cover.jpg",
+      "focus": "50% 30%",
+      "alt": "Illustration of a bride and groom seen from behind, her long veil flying"
+    },
+    "cutout": "cover-cutout.png",
+    "share": "share.jpg",
+    "icon": "icon.png",
+    "story": [
+      {
+        "src": "car.jpg",
+        "alt": "Illustration of a small red car with a veil tied to the back"
+      },
+      {
+        "src": "coupes.jpg",
+        "alt": "Illustration of champagne glasses stacked in a pyramid"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "heel.jpg",
+        "alt": "Illustration of a white high-heeled shoe with a red sole"
+      },
+      {
+        "src": "coupes.jpg",
+        "alt": "Illustration of champagne glasses stacked in a pyramid"
+      },
+      {
+        "src": "cover.jpg",
+        "focus": "50% 30%",
+        "alt": "Illustration of a bride and groom seen from behind, her long veil flying"
+      },
+      {
+        "src": "car.jpg",
+        "alt": "Illustration of a small red car with a veil tied to the back"
+      }
+    ]
+  },
+  "effects": [],
+  "music": null,
+  "party": {
+    "bride": [
+      {
+        "name": "Ifeoma Obi",
+        "role": "moh"
+      },
+      {
+        "name": "Giulia Ricci",
+        "role": "bmaid"
+      }
+    ],
+    "groom": [
+      {
+        "name": "Marco Ferri",
+        "role": "best"
+      },
+      {
+        "name": "Kene Obi",
+        "role": "gman"
+      }
+    ]
+  },
+  "gifts": [],
+  "attire": null,
+  "backend": null,
+  "admin": false
+}

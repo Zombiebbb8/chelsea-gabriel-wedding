@@ -1,0 +1,21 @@
+{
+  "intro": { "issue": "The wedding issue", "tap": "Turn the page" },
+  "hero": {
+    "headline": "{first} <em>marries</em> {second}",
+    "eyebrow": "Together with their families, they invite you to {city} on {weekday}, {date}.",
+    "cta": "Say you'll come",
+    "contents": "In this issue"
+  },
+  "countdown": { "label": "Out in" },
+  "lines": {
+    "story": "How they met",
+    "party": "The people beside them",
+    "details": "The day, hour by hour",
+    "venue": "Where to find us",
+    "timeline": "The running order",
+    "gallery": "The portfolio",
+    "rsvp": "Your reply card",
+    "photos": "Your own pictures",
+    "faq": "Your questions, answered"
+  }
+}

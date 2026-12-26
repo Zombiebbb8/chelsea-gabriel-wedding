@@ -1,0 +1,30 @@
+{
+  "place": { "full": "{city}, {country}", "short": "{city} · {country}" },
+  "countdown": { "label": "In bloom in" },
+  "story": {
+    "p1": "Emeka asked to borrow a spade. He has never given it back.",
+    "p2": "They had plots side by side at the allotment for a year before either of them said anything that was not about slugs.",
+    "p3": "He proposed between the runner beans and the sweet peas. Florence said yes with mud up to her elbows."
+  },
+  "details": {
+    "date": "When",
+    "dateBody": "Saturday<br>June 12, 2027<br>Arrive from 1:30 PM",
+    "location": "Where",
+    "locationBody": "A walled garden near Bath<br>Address to follow",
+    "reception": "Afterwards",
+    "receptionBody": "Supper on the lawn at 5:00 PM<br>Dancing until 11:00 PM"
+  },
+  "venue": {
+    "title": "Down the <em>garden path</em>",
+    "blurb": "Bath is ninety minutes from London by train. We will arrange cars from the station.",
+    "region": "Somerset countryside",
+    "times": "Ceremony at 2:00 PM · Supper at 5:00 PM"
+  },
+  "gallery": { "eyebrow": "From the garden", "title": "Picked for <em>you</em>" },
+  "rsvp": { "title": "Will you <em>come?</em>", "intro": "Say yes and see what happens to the flowerbed." },
+  "questions": [
+    { "q": "What should I wear?", "a": "Something you can dance on grass in. Block heels and flat shoes will thank you." },
+    { "q": "What if it rains?", "a": "The garden will be grateful, and there is a large marquee." },
+    { "q": "Are children welcome?", "a": "Very. There will be a den, a treasure hunt and plenty of cake." }
+  ]
+}

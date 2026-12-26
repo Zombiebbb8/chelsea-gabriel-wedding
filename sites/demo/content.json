@@ -1,0 +1,24 @@
+{
+  "place": { "full": "{city}, {country}", "short": "{city} · {country}" },
+  "countdown": { "label": "Days until we say yes" },
+  "story": {
+    "p1": "They met on a delayed train, sharing the last working socket and a bag of oranges.",
+    "p2": "Four years, two cities and one very patient dog later, they are getting married by the sea.",
+    "p3": "They would love you to be there."
+  },
+  "details": {
+    "dateBody": "Saturday<br>September 11, 2027<br>Guests arrive from 2:30 PM",
+    "locationBody": "Cascais, Portugal<br>Venue to be announced",
+    "receptionBody": "Ceremony at 3:00 PM<br>Dinner at 6:00 PM<br>Dancing until 11:00 PM"
+  },
+  "venue": {
+    "blurb": "A small fishing town where the river meets the Atlantic.",
+    "region": "30 minutes by train from Lisbon",
+    "times": "Ceremony at 3:00 PM · Dinner at 6:00 PM"
+  },
+  "rsvp": { "deadline": "Kindly reply by {rsvpDeadline}" },
+  "questions": [
+    { "q": "What should I wear?", "a": "Summer formal. The ceremony is on grass, so flat shoes are a good idea." },
+    { "q": "Can I bring a guest?", "a": "Your invitation shows how many places we have saved for you." }
+  ]
+}

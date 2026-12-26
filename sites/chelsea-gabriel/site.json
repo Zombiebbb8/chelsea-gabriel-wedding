@@ -1,0 +1,339 @@
+{
+  "slug": "chelsea-gabriel",
+  "url": "https://rsvphub.cc",
+  "languages": [
+    "en",
+    "ig",
+    "yo"
+  ],
+  "couple": {
+    "first": "Chelsea",
+    "second": "Gabriel",
+    "monogram": "C & G"
+  },
+  "event": {
+    "title": "Chelsea & Gabriel's Wedding",
+    "start": "2027-03-20T12:00:00+01:00",
+    "end": "2027-03-20T19:45:00+01:00",
+    "timezone": "Africa/Lagos",
+    "calendarNote": "Guests arrive from 12:00 PM. Lunch and reception at 4:30 PM."
+  },
+  "venue": {
+    "name": null,
+    "address": null,
+    "city": "Enugu",
+    "country": "Nigeria",
+    "lat": 6.4698,
+    "lon": 7.4951,
+    "weather": true
+  },
+  "rsvp": {
+    "deadline": "2027-02-01",
+    "maxGuests": 4,
+    "meals": [
+      "No preference",
+      "Vegetarian",
+      "Vegan",
+      "Gluten-free"
+    ]
+  },
+  "unlocks": {
+    "timeline": "2027-03-06",
+    "photos": "2027-03-20"
+  },
+  "access": {
+    "code": "chelsea",
+    "hint": {
+      "en": "Hint: the bride's name",
+      "ig": "Ọtụtụ: aha nwunye",
+      "yo": "Ìtọ́kasí: orúkọ ìyàwó"
+    }
+  },
+  "sections": [
+    "hero",
+    "countdown",
+    "story",
+    "party",
+    "details",
+    "venue",
+    "timeline",
+    "gallery",
+    "rsvp",
+    "photos",
+    "faq"
+  ],
+  "pages": [
+    "attire",
+    "travel",
+    "gifts"
+  ],
+  "theme": {
+    "colors": {
+      "primary": "#6b7045",
+      "primaryDark": "#4a4e2e",
+      "primaryLight": "#8a9058",
+      "primaryPale": "#c8cc9a",
+      "accent": "#c9a84c",
+      "accentDark": "#7d5d1c",
+      "accentLight": "#e2c87a",
+      "paper": "#faf8f0",
+      "paperAlt": "#f4eed8",
+      "paperDeep": "#ede5cc",
+      "night": "#1c1a10",
+      "ink": "#2a2818",
+      "muted": "#665d40",
+      "seal": "#6b2030"
+    },
+    "fonts": {
+      "serif": "Cormorant Garamond",
+      "sans": "Jost",
+      "script": "Great Vibes"
+    },
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap"
+  },
+  "illustration": "igbo-yoruba-couple",
+  "images": {
+    "hero": {
+      "src": "hero.jpg",
+      "focus": "50% 38%",
+      "alt": "Gabriel and Chelsea in traditional attire, faces hidden behind a red beaded fan that reads Mrs. Alade"
+    },
+    "share": "og-cover.jpg",
+    "icon": "apple-touch-icon.png",
+    "story": [
+      {
+        "src": "couple.jpg",
+        "focus": "52% 50%",
+        "alt": "Chelsea laughing with a red beaded fan as Gabriel holds her under an avenue of trees"
+      },
+      {
+        "src": "hands.jpg",
+        "focus": "50% 40%",
+        "alt": "Chelsea and Gabriel in emerald, hand in hand beside a lake"
+      },
+      {
+        "src": "photo-5.jpg",
+        "focus": "50% 50%",
+        "alt": "Gabriel leaning in close to Chelsea under an avenue of trees"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "g-lake.jpg",
+        "focus": "50% 50%",
+        "alt": "Hand in hand beside the lake"
+      },
+      {
+        "src": "g-tunnel.jpg",
+        "focus": "50% 50%",
+        "alt": "Under an avenue of trees"
+      },
+      {
+        "src": "gallery-3.jpg",
+        "focus": "50% 0%",
+        "alt": "Side by side in burgundy and gold"
+      },
+      {
+        "src": "g-walk.jpg",
+        "focus": "50% 50%",
+        "alt": "Walking hand in hand across the lawn"
+      },
+      {
+        "src": "g-dance.jpg",
+        "focus": "50% 50%",
+        "alt": "Dancing in the garden"
+      },
+      {
+        "src": "g-kiss.jpg",
+        "focus": "50% 50%",
+        "alt": "Behind the red beaded fan"
+      },
+      {
+        "src": "gallery-4.jpg",
+        "focus": "50% 0%",
+        "alt": "Together on the garden path"
+      }
+    ]
+  },
+  "hostsProduct": true,
+  "effects": [
+    "petals",
+    "fireflies",
+    "sparkles",
+    "grain"
+  ],
+  "music": {
+    "src": "music.m4a",
+    "title": "Mma",
+    "artist": "Chike",
+    "volume": 0.22
+  },
+  "party": {
+    "bride": [],
+    "groom": []
+  },
+  "gifts": [
+    {
+      "type": "bank",
+      "label": "GTBank · Nigeria",
+      "name": "Gabriel Adeyinka Aladegbemi",
+      "number": "0216963989"
+    },
+    {
+      "type": "registry",
+      "label": "Amazon · Gift Registry",
+      "name": "Our Wishlist",
+      "url": null
+    },
+    {
+      "type": "crypto",
+      "label": "Bitcoin · BTC",
+      "name": "Send Bitcoin",
+      "address": null
+    }
+  ],
+  "attire": {
+    "orderDeadline": "2026-11-15",
+    "ordersOpen": true,
+    "catalog": {
+      "groom": {
+        "id": "groom",
+        "label": "Groom's Family / Friends",
+        "blurb": "Standing with Gabriel — emerald green, worn by his family and friends.",
+        "image": "photos/asoebi-groom.jpg",
+        "swatch": [
+          "#3f5c22",
+          "#dcd9b0"
+        ],
+        "askGender": true,
+        "variants": {
+          "male": {
+            "fabric": {
+              "name": "Pale Mint",
+              "colour": "Soft mint green, woven texture",
+              "image": "photos/asoebi-groom-male.jpg",
+              "detail": "A soft mint green with a subtle woven damask, cut for kaftans, senators and agbada."
+            },
+            "accessory": {
+              "type": "cap",
+              "name": "Matching Cap",
+              "image": "photos/asoebi-gele-cap.jpg",
+              "blurb": "The matching cap, cut from the same run of cloth."
+            }
+          },
+          "female": {
+            "fabric": {
+              "name": "Emerald Green",
+              "colour": "Emerald green sequinned lace",
+              "image": "photos/asoebi-groom-female.jpg",
+              "detail": "A deep emerald lace under a wash of sequins, cut for iro and buba or a fitted gown."
+            },
+            "accessory": {
+              "type": "gele",
+              "name": "Matching Gele",
+              "image": "photos/asoebi-gele-cap.jpg",
+              "blurb": "The matching gele, cut from the same run of cloth."
+            }
+          }
+        }
+      },
+      "bride": {
+        "id": "bride",
+        "label": "Bride's Family / Friends",
+        "blurb": "Standing with Chelsea — burgundy and gold, worn by her family and friends.",
+        "image": "photos/asoebi-bride.jpg",
+        "swatch": [
+          "#6b1f3a",
+          "#c9a84c"
+        ],
+        "askGender": false,
+        "implicitGender": "female",
+        "variants": {
+          "female": {
+            "fabric": {
+              "name": "Burgundy & Gold",
+              "colour": "Burgundy and gold floral lace",
+              "image": "photos/asoebi-bride.jpg",
+              "detail": "A burgundy and gold sequinned floral lace, cut for iro and buba or a fitted gown."
+            },
+            "accessory": null
+          }
+        }
+      }
+    },
+    "payment": [
+      {
+        "region": "United States",
+        "flag": "🇺🇸",
+        "currencies": [
+          "USD",
+          "GBP",
+          "EUR",
+          "CAD"
+        ],
+        "methods": [
+          {
+            "id": "paypal",
+            "name": "PayPal",
+            "mark": "P",
+            "brand": "linear-gradient(135deg,#009CDE,#002F86)",
+            "fields": [
+              {
+                "label": "PayPal",
+                "value": "gabriell778"
+              }
+            ]
+          },
+          {
+            "id": "zelle",
+            "name": "Zelle",
+            "mark": "Z",
+            "brand": "linear-gradient(135deg,#8A47E0,#6D1ED4)",
+            "fields": [
+              {
+                "label": "Zelle",
+                "value": "adeyinkaaladegbemi@gmail.com"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "region": "Nigeria",
+        "flag": "🇳🇬",
+        "currencies": [
+          "NGN"
+        ],
+        "methods": [
+          {
+            "id": "wema",
+            "name": "Wema Bank",
+            "mark": "W",
+            "brand": "linear-gradient(135deg,#8E3B8E,#5B1F55)",
+            "fields": [
+              {
+                "label": "Bank",
+                "value": "Wema Bank",
+                "copy": false
+              },
+              {
+                "label": "Account Name",
+                "value": "Gbolahan Sodiq Badejo"
+              },
+              {
+                "label": "Account Number",
+                "value": "0253637011"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "backend": {
+    "url": "https://nakadctpdszskvooftln.supabase.co",
+    "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ha2FkY3RwZHN6c2t2b29mdGxuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgzMDExMzcsImV4cCI6MjA5Mzg3NzEzN30.iNYd01ff_TKKmGRb0pTB3fch_EIavoGaOnXAJt36jms",
+    "turnstileKey": "0x4AAAAAADsdSSbo8_rGS38K"
+  },
+  "admin": true
+}

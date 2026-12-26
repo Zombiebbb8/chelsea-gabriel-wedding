@@ -1,0 +1,63 @@
+<svg class="env-svg" viewBox="0 0 380 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="envMain" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#f8f2e0"/><stop offset="55%" style="stop-color:#f0e8d0"/><stop offset="100%" style="stop-color:#e6ddc0"/></linearGradient>
+    <linearGradient id="envFlapG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#f6efdb"/><stop offset="100%" style="stop-color:#e4dcbd"/></linearGradient>
+    <linearGradient id="envL" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#e9e1c4"/><stop offset="100%" style="stop-color:#f3ecd6"/></linearGradient>
+    <linearGradient id="envR" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#f3ecd6"/><stop offset="100%" style="stop-color:#e7dfc2"/></linearGradient>
+    <linearGradient id="envB" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#f0e8cf"/><stop offset="100%" style="stop-color:#e0d8b8"/></linearGradient>
+    <radialGradient id="waxG" cx="42%" cy="38%" r="70%"><stop offset="0%" style="stop-color:#6e2032"/><stop offset="60%" style="stop-color:#5c1828"/><stop offset="100%" style="stop-color:#48101e"/></radialGradient>
+  </defs>
+  <rect x="0" y="0" width="380" height="260" rx="3" fill="url(#envMain)"/>
+  <!-- Hidden gold sprigs on the paper beneath the flap — revealed only when it opens -->
+  <g opacity=".45" stroke="var(--accent)" stroke-width=".9" fill="none">
+    <path d="M40,30 q22,14 48,16" /><ellipse cx="52" cy="34" rx="7" ry="3" transform="rotate(28 52 34)"/><ellipse cx="66" cy="40" rx="7" ry="3" transform="rotate(18 66 40)"/><ellipse cx="80" cy="44" rx="6" ry="2.6" transform="rotate(8 80 44)"/>
+    <path d="M340,30 q-22,14 -48,16"/><ellipse cx="328" cy="34" rx="7" ry="3" transform="rotate(-28 328 34)"/><ellipse cx="314" cy="40" rx="7" ry="3" transform="rotate(-18 314 40)"/><ellipse cx="300" cy="44" rx="6" ry="2.6" transform="rotate(-8 300 44)"/>
+  </g>
+  <!-- Side and bottom folds -->
+  <polygon points="0,0 0,260 176,142" fill="url(#envL)"/>
+  <polygon points="380,0 380,260 204,142" fill="url(#envR)"/>
+  <polygon points="0,260 380,260 190,144" fill="url(#envB)"/>
+  <line x1="0" y1="260" x2="190" y2="144" stroke="rgba(150,138,95,.28)" stroke-width=".8"/>
+  <line x1="380" y1="260" x2="190" y2="144" stroke="rgba(150,138,95,.28)" stroke-width=".8"/>
+  <!-- Gold foil double frame -->
+  <rect x="9" y="9" width="362" height="242" rx="2" fill="none" stroke="rgb(var(--accent-rgb)/.5)" stroke-width="1"/>
+  <rect x="13" y="13" width="354" height="234" rx="2" fill="none" stroke="rgb(var(--accent-rgb)/.22)" stroke-width=".7"/>
+  <!-- Calligraphy on the front -->
+  <text x="190" y="226" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="21" fill="#8a7a3c" opacity=".85">{{couple}}</text>
+  <text x="190" y="243" text-anchor="middle" font-family="'Jost',sans-serif" font-size="6.5" letter-spacing="3.5" fill="rgba(138,122,60,.65)">{{line}}</text>
+  <g opacity=".55" fill="var(--accent)">
+    <rect x="118" y="222" width="4" height="4" transform="rotate(45 120 224)"/>
+    <rect x="258" y="222" width="4" height="4" transform="rotate(45 260 224)"/>
+  </g>
+  <g id="flap-group">
+    <polygon points="0,0 380,0 190,152" fill="url(#envFlapG)"/>
+    <polygon points="0,0 380,0 190,152" fill="none" stroke="rgb(var(--accent-rgb)/.45)" stroke-width="1"/>
+    <polygon points="10,6 370,6 190,146" fill="none" stroke="rgb(var(--accent-rgb)/.22)" stroke-width=".7"/>
+    <line x1="0" y1="0" x2="190" y2="152" stroke="rgba(150,138,95,.3)" stroke-width="1"/>
+    <line x1="380" y1="0" x2="190" y2="152" stroke="rgba(150,138,95,.3)" stroke-width="1"/>
+    <!-- Foil-dot liner pattern -->
+    <g opacity=".4" fill="var(--accent)">
+      <rect x="118" y="34" width="3" height="3" transform="rotate(45 119.5 35.5)"/>
+      <rect x="188" y="52" width="3" height="3" transform="rotate(45 189.5 53.5)"/>
+      <rect x="258" y="34" width="3" height="3" transform="rotate(45 259.5 35.5)"/>
+      <rect x="152" y="80" width="3" height="3" transform="rotate(45 153.5 81.5)"/>
+      <rect x="226" y="80" width="3" height="3" transform="rotate(45 227.5 81.5)"/>
+      <rect x="188" y="112" width="3" height="3" transform="rotate(45 189.5 113.5)"/>
+    </g>
+  </g>
+  <!-- Poured wax seal -->
+  <g class="wax-glow">
+    <circle cx="190" cy="160" r="36" fill="url(#waxG)"/>
+    <circle cx="160" cy="146" r="9" fill="#531524"/>
+    <circle cx="222" cy="172" r="8" fill="#4c1220"/>
+    <circle cx="176" cy="192" r="7" fill="#531524"/>
+    <circle cx="212" cy="132" r="6.5" fill="#5c1828"/>
+    <circle cx="156" cy="176" r="5.5" fill="#4c1220"/>
+    <circle cx="190" cy="160" r="29" fill="none" stroke="rgb(var(--accent-rgb)/.4)" stroke-width="1"/>
+    <circle cx="190" cy="160" r="26" fill="none" stroke="rgba(120,50,60,.55)" stroke-width=".8"/>
+    <text x="190" y="168" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="22" fill="rgba(230,190,150,.9)">{{monogram}}</text>
+    <ellipse cx="178" cy="146" rx="12" ry="6" fill="rgba(255,255,255,.09)" transform="rotate(-24 178 146)"/>
+    <ellipse cx="204" cy="180" rx="8" ry="4" fill="rgba(0,0,0,.14)" transform="rotate(-24 204 180)"/>
+  </g>
+  <rect x="0" y="0" width="380" height="260" rx="3" fill="none" stroke="rgb(var(--accent-rgb)/.45)" stroke-width="1"/>
+</svg>

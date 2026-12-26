@@ -1,0 +1,58 @@
+{
+  "slug": "demo",
+  "url": "https://demo.rsvphub.cc",
+  "languages": ["en"],
+  "couple": { "first": "Imani", "second": "Tomas", "monogram": "I & T" },
+  "event": {
+    "title": "Imani & Tomas's Wedding",
+    "start": "2027-09-11T15:00:00+01:00",
+    "end": "2027-09-11T23:00:00+01:00",
+    "timezone": "Europe/Lisbon",
+    "calendarNote": "Ceremony at 3:00 PM. Dinner and dancing to follow."
+  },
+  "venue": {
+    "name": null, "address": null, "city": "Cascais", "country": "Portugal",
+    "lat": 38.6968, "lon": -9.4215, "weather": true
+  },
+  "rsvp": { "deadline": "2027-07-15", "maxGuests": 2, "meals": ["No preference", "Vegetarian", "Vegan"] },
+  "unlocks": { "timeline": "2027-08-28", "photos": "2027-09-11" },
+  "access": null,
+  "sections": ["hero", "countdown", "story", "party", "details", "venue", "gallery", "rsvp", "faq"],
+  "pages": [],
+  "theme": {
+    "colors": {
+      "primary": "#3f6275", "primaryDark": "#274454", "primaryLight": "#6f93a6", "primaryPale": "#c3d6df",
+      "accent": "#c98a6b", "accentDark": "#8a4a2c", "accentLight": "#e8b89d",
+      "paper": "#f8f7f4", "paperAlt": "#e9eef0", "paperDeep": "#d9e1e4",
+      "night": "#14212b", "ink": "#1c2a33", "muted": "#51626c", "seal": "#8a3b2c"
+    },
+    "fonts": { "serif": "Playfair Display", "sans": "Figtree", "script": "Pinyon Script" },
+    "fontsUrl": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+  },
+  "illustration": null,
+  "images": {
+    "hero": { "src": "hero.jpg", "focus": "50% 50%", "alt": "Illustration of a low sun over layered hills" },
+    "share": "share.jpg",
+    "icon": "icon.png",
+    "story": [
+      { "src": "dunes.jpg", "alt": "Illustration of morning light over the dunes" },
+      { "src": "dusk.jpg", "alt": "Illustration of dusk over the water" }
+    ],
+    "gallery": [
+      { "src": "grove.jpg", "alt": "Illustration of a grove in pale light" },
+      { "src": "clay.jpg", "alt": "Illustration of clay hills" },
+      { "src": "dunes.jpg", "alt": "Illustration of morning light over the dunes" },
+      { "src": "dusk.jpg", "alt": "Illustration of dusk over the water" }
+    ]
+  },
+  "effects": ["grain"],
+  "music": null,
+  "party": {
+    "bride": [{ "name": "Zuri Bell", "role": "moh" }, { "name": "Lena Cruz", "role": "bmaid" }],
+    "groom": [{ "name": "Rui Prata", "role": "best" }, { "name": "Owen Hale", "role": "gman" }]
+  },
+  "gifts": [],
+  "attire": null,
+  "backend": null,
+  "admin": false
+}

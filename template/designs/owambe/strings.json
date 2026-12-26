@@ -1,0 +1,11 @@
+{
+  "nav": { "colours": "Colours" },
+  "intro": { "invited": "You're invited", "tap": "Tap to open" },
+  "hero": { "eyebrow": "Our families invite you to the wedding of", "cta": "I'll be there", "colours": "Colours of the day:" },
+  "colours": {
+    "names": "{colours}",
+    "eyebrow": "Aso-ebi",
+    "title": "Colours of the <em>day</em>",
+    "intro": "Come dressed in {colours}, and we will know you are family."
+  }
+}

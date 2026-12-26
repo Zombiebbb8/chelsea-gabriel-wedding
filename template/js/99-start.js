@@ -1,0 +1,17 @@
+initGate();
+initEnvelope();
+initNav();
+initReveal();
+initMusic();
+initEffects();
+typeHeroDate();
+scrambleLabel();
+startCountdown();
+initSlides();
+initWeather();
+initGallery();
+initRsvp();
+initGuestPortal();
+const savedLang = store.get('wdg_lang');
+if (savedLang && savedLang !== currentLang && document.querySelector(`.lang[data-lang="${CSS.escape(savedLang)}"]`)) setLang(savedLang);
+if (root.dataset.stage === 'site' && PAGE.id === 'home') continueToNext();

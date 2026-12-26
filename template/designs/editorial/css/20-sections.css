@@ -1,0 +1,53 @@
+/* The shared sections, laid out as pages: hairlines, very large type, and a number on every page. */
+.nav-over:not(.scrolled) { background: none; color: var(--ink); }
+.nav-over:not(.scrolled) .nav-rsvp { background: var(--ink); color: var(--paper); }
+.nav-over:not(.scrolled) .lang { opacity: 1; }
+.nav-mono { font-weight: 500; letter-spacing: -.04em; }
+.btn, .chip { border-radius: 0; letter-spacing: 0; font-weight: 700; font-size: 1rem; }
+.title { font-weight: 400; font-size: clamp(3.5rem, 9vw, 8rem); line-height: .88; letter-spacing: -.05em; margin-left: -.03em; }
+/* Beside a second column the title has only that column's width. */
+@media (min-width: 900px) { .split .title { font-size: clamp(3rem, 5.6vw, 6.4rem); } }
+.eyebrow { font-size: 1rem; font-weight: 700; letter-spacing: 0; text-transform: none; }
+main :is(h3, .qa summary, .party-card strong) { letter-spacing: -.02em; }
+
+main { counter-reset: page; }
+main > section:not(#hero, .countdown) { position: relative; counter-increment: page; }
+main > section:not(#hero, .countdown)::before { content: counter(page); position: absolute; z-index: 2; top: 24px; right: var(--gutter); font-weight: 700; color: var(--mark); }
+
+/* The countdown and the questions stay on white; red is kept for the venue and the back cover. */
+main > :is(.countdown, #faq) { background: var(--paper); color: var(--ink); --line: rgb(var(--primary-rgb) / .24); --quiet: var(--muted); --mark: var(--accent-dark); }
+main > .countdown { border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.count { gap: 0; margin-top: 18px; }
+.count-unit { flex: 1 1 0; max-width: 300px; }
+.count-unit + .count-unit { border-left: 1px solid var(--line); }
+.count-num { font: 400 clamp(2.9rem, 13vw, 11rem)/.95 var(--serif); letter-spacing: -.06em; font-variant-numeric: lining-nums tabular-nums; }
+#faq .qa p { color: var(--muted); } #faq .qa a { color: var(--mark); }
+
+.prose p:first-child { font-size: clamp(1.9rem, 3vw, 2.75rem); line-height: 1.08; letter-spacing: -.025em; font-style: italic; margin-bottom: 28px; }
+.prose p:nth-child(2)::first-letter { float: left; font-size: 5.1em; line-height: .74; padding: .06em .07em 0 0; color: var(--mark); }
+.story-photos { min-height: 125vw; }
+@media (min-width: 900px) { main > .story { grid-template-columns: 1fr 1fr; } .story-photos { min-height: 860px; } }
+
+.fact h3 { font-size: 2rem; }
+.party-face { background: var(--ground); }
+.party-mono { font: 400 5.5rem/1 var(--serif); letter-spacing: -.08em; color: var(--primary); }
+.party-card strong { font-size: 1.5rem; }
+.venue { border-width: 0; border-top: 2px solid; }
+.venue-map { filter: none; }
+.venue-copy h3 { font-size: 3rem; letter-spacing: -.04em; }
+main > .gallery { background: var(--ground); color: var(--ground-ink); --mark: var(--primary); }
+.shot { margin-right: 0; width: clamp(270px, 34vw, 480px); aspect-ratio: 3 / 4; }
+.shot:nth-child(even) { width: clamp(210px, 24vw, 340px); aspect-ratio: auto; }
+.lightbox { background: rgb(var(--ink-rgb) / .97); }
+
+/* The reply card that falls out of every magazine. */
+main > .rsvp { background: var(--ground); overflow: hidden; }
+.rsvp .wrap { position: relative; max-width: 1080px; padding: clamp(60px, 7vw, 88px) clamp(22px, 5vw, 70px) clamp(36px, 6vw, 70px); background: var(--paper); box-shadow: 0 16px 36px rgb(var(--ground-ink-rgb) / .18); }
+.rsvp .wrap::before { content: ''; position: absolute; top: 24px; left: clamp(22px, 5vw, 70px); width: 132px; height: 22px; background: repeating-linear-gradient(90deg, var(--ink) 0 3px, transparent 3px 7px, var(--ink) 7px 9px, transparent 9px 14px, var(--ink) 14px 19px, transparent 19px 22px); }
+.rsvp .title { font-size: clamp(3.2rem, 6vw, 5.4rem); }
+.field input:not([type="radio"]), .field select, .field textarea { border-width: 0 0 1px; border-color: var(--ink); border-radius: 0; padding-inline: 2px; font-family: var(--serif); font-size: 1.25rem; }
+.choice { border-radius: 0; }
+@media (min-width: 960px) { .rsvp .wrap { transform: rotate(-.8deg); } .rsvp .split > :first-child { position: static; } }
+@media (max-width: 599px) { main > .rsvp { padding-inline: 12px; } }
+.foot { border-top: 0; }
+.foot-names { font-size: clamp(2.5rem, 11vw, 9rem); line-height: .9; letter-spacing: -.055em; }

@@ -1,0 +1,134 @@
+{
+  "place": {
+    "full": {
+      "en": "Enugu, Nigeria",
+      "ig": "Enugwu, Naịjịrịa",
+      "yo": "Enugu, Nàìjíríà"
+    },
+    "short": {
+      "en": "Enugu · Nigeria",
+      "ig": "Enugwu · Naịjịrịa",
+      "yo": "Enugu · Nàìjíríà"
+    }
+  },
+  "hero": {
+    "couple": {
+      "en": "Igbo Bride · Yorùbá Groom — Two Cultures, One Love",
+      "ig": "Nwunye Igbo · Di Yorùbá — Omenala Abụọ, Ịhụnanya Otu",
+      "yo": "Ìyàwó Igbo · Ọkọ Yorùbá — Àṣà Méjì, Ìfẹ́ Kan"
+    }
+  },
+  "countdown": {
+    "label": {
+      "en": "Days until our Traditional Marriage",
+      "ig": "Ụbọchị ruo Igba Nkwụ anyị",
+      "yo": "Àwọn ọjọ́ tó kù sí Ìgbéyàwó Ìbílẹ̀ wa"
+    }
+  },
+  "story": {
+    "p1": {
+      "en": "Their story began through the bond of family — a connection made possible by a brother and sister who brought two hearts together.",
+      "ig": "Akụkọ ha malitere site na njikọ ezinụlọ — njikọ nke nwanne nwoke na nwanne nwanyị mere ka obi abụọ zute.",
+      "yo": "Ìtàn wọn bẹ̀rẹ̀ nípasẹ̀ ìdè ìdílé — ìsopọ̀ tí arákùnrin àti arábìnrin kan ṣe tí ó mú ọkàn méjì papọ̀."
+    },
+    "p2": {
+      "en": "What started with simple conversations soon became endless laughter, unforgettable memories, and a friendship that felt effortless. Before long, they became inseparable — discovering in each other not only love, but a true best friend.",
+      "ig": "Ihe malitere dịka mkparịta ụka nkịtị ghọrọ ọchị na-adịghị agwụ, ncheta a na-apụghị ichefu, na ọbụbụenyi dị mfe. N'oge na-adịghị anya, ha ghọrọ ndị a na-apụghị ikewapụ — na-achọpụta n'ime ibe ha ọ bụghị naanị ịhụnanya, kama ezigbo enyi.",
+      "yo": "Ohun tí ó bẹ̀rẹ̀ pẹ̀lú ìjíròrò kékeré di ẹ̀rín àìlópin, ìrántí àìgbàgbé, àti ọ̀rẹ́ tí ó rọrùn. Láìpẹ́, wọ́n di aláìlèpínyà — tí wọ́n ń rí nínú ara wọn kì í ṣe ìfẹ́ nìkan, ṣùgbọ́n ọ̀rẹ́ tòótọ́."
+    },
+    "p3": {
+      "en": "Their friendship blossomed into a beautiful relationship, and for the past six years they have built a love rooted in trust, joy, and countless memories shared together.",
+      "ig": "Ọbụbụenyi ha toro ghọọ mmekọrịta mara mma, ma kemgbe afọ isii, ha ewubela ịhụnanya gbanyere mkpọrọgwụ na ntụkwasị obi, ọṅụ, na ọtụtụ ncheta ha na-ekekọrịta.",
+      "yo": "Ọ̀rẹ́ wọn yípadà sí ìbáṣepọ̀ tí ó lẹ́wà, àti fún ọdún mẹ́fà sẹ́yìn, wọ́n ti kọ́ ìfẹ́ tí ó fìdímúlẹ̀ nínú ìgbẹ́kẹ̀lé, ayọ̀, àti àìmoye ìrántí tí wọ́n pín papọ̀."
+    },
+    "p4": {
+      "en": "With grateful hearts, they invite you — their cherished family and friends — to join them as they celebrate their love, honor the journey that brought them here, and welcome a new chapter filled with family, tradition, and togetherness.",
+      "ig": "Site n'obi ekele, ha na-akpọ unu — ezinụlọ na ndị enyi ha hụrụ n'anya — ka unu sonyere ha n'ememe ịhụnanya ha, ịsọpụrụ njem kpọtara ha ebe a, na ịnabata isi ọhụrụ jupụtara na ezinụlọ, omenala, na ịdị n'otu.",
+      "yo": "Pẹ̀lú ọkàn ọpẹ́, wọ́n pè yín — ìdílé àti àwọn ọ̀rẹ́ wọn ọ̀wọ́n — láti darapọ̀ mọ́ wọn bí wọ́n ti ń ṣayẹyẹ ìfẹ́ wọn, bọlá fún ìrìn àjò tí ó mú wọn dé ibí, àti kí wọ́n gba orí tuntun tí ó kún fún ìdílé, àṣà, àti ìrẹ́pọ̀."
+    }
+  },
+  "details": {
+    "dateBody": {
+      "en": "Saturday<br>March 20, 2027<br>Guests arrive from 12:00 PM",
+      "ig": "Satọdee<br>March 20, 2027<br>Ndị ọbịa bịa site na 12:00 ehihie",
+      "yo": "Ọjọ́Àbámẹ́ta<br>March 20, 2027<br>Àwọn àlejò dé láti 12:00 ọ̀sán"
+    },
+    "locationBody": {
+      "en": "Enugu, Nigeria<br>Venue to be announced",
+      "ig": "Enugwu, Naịjịrịa<br>Ebe ememe ga-akọwa",
+      "yo": "Enugu, Nàìjíríà<br>Ibi àyẹyẹ láti pín"
+    },
+    "receptionBody": {
+      "en": "Ceremony from 12:00 PM<br>Lunch &amp; Reception at 4:30 PM<br>Celebration until 7:45 PM",
+      "ig": "Ememe site na 12:00 ehihie<br>Nri na Nnabata na 4:30 PM<br>Ememe ruo 7:45 PM",
+      "yo": "Àyẹyẹ láti 12:00 ọ̀sán<br>Oúnjẹ àti Àpéjọ ní 4:30 PM<br>Àyẹyẹ títí 7:45 PM"
+    }
+  },
+  "venue": {
+    "blurb": {
+      "en": "The Coal City — heart of Igbo culture and one of Nigeria's most beautiful cities in the Southeast.",
+      "ig": "Obodo Coal City — obi nke omenala Igbo na otu n'ime obodo kachasị mma n'Naịjịrịa.",
+      "yo": "Ìlú Coal — ọkàn àṣà Igbo àti ọ̀kan lára àwọn ìlú tó rẹwà jù lọ ní Ìlà-Oòrùn Nàìjíríà."
+    },
+    "region": {
+      "en": "Enugu State, Eastern Nigeria",
+      "ig": "Steeti Enugwu, Ọwịwa Anyanwụ Naịjịrịa",
+      "yo": "Ìpínlẹ̀ Enugu, Ìlà-Oòrùn Nàìjíríà"
+    },
+    "times": {
+      "en": "Guests arrive from 12:00 PM · Reception from 4:30 PM",
+      "ig": "Ndị ọbịa bịa site na 12:00 ehihie · Nnabata site na 4:30 PM",
+      "yo": "Àwọn àlejò dé láti 12:00 ọ̀sán · Àpéjọ láti 4:30 PM"
+    },
+    "transport": {
+      "en": "Transport arrangements will be communicated",
+      "ig": "A ga-ekwusị ihe gbasara njem",
+      "yo": "Àwọn ètò ọkọ̀ àárò wà láti pín"
+    }
+  },
+  "rsvp": {
+    "deadline": {
+      "en": "Kindly reply by February 1st, 2027",
+      "ig": "Zaa tupu February 1, 2027",
+      "yo": "Jọ̀wọ́ dáhùn kí Oṣù Kejì 1, 2027 tó dé"
+    }
+  },
+  "questions": [
+    {
+      "q": "When is the RSVP deadline?",
+      "a": "Please confirm your attendance by <strong>February 1st, 2027</strong>. This allows us to finalise catering, seating, and arrangements for your comfort. Late RSVPs may not be accommodated."
+    },
+    {
+      "q": "Can I bring a plus-one?",
+      "a": "Due to venue capacity, attendance is limited to those named on the invitation. If your invitation includes a guest, their name will appear on it. Kindly reach out to us directly if you have any questions."
+    },
+    {
+      "q": "Are children welcome?",
+      "a": "Children of immediate family are warmly welcome. We kindly ask that other guests arrange childcare so that all adults can enjoy the evening fully. If you are bringing children, please say how many in the message box on the RSVP form."
+    },
+    {
+      "q": "What is the dress code?",
+      "a": "Nigerian traditional attire is warmly encouraged — Aso-Ebi, Ankara, Isiagu, Agbada, and Kaftan are all welcome. Our aso-ebi colours are <strong>Pale Mint</strong> for the men and <strong>Emerald Green</strong> for the women on the groom's side, and <strong>Burgundy &amp; Gold</strong> on the bride's side. Confirmed guests can see the fabric and order it on the <a href=\"/attire\">attire page</a>.<br><br>Buying the aso-ebi is completely optional. If it is not something you would like to take on, please simply wear anything in our colours — green for the groom's side, burgundy and gold for the bride's — and you will match us perfectly on the day. What matters to us is that you are there, not what the cloth cost.<br><br>Western formal wear is also welcome."
+    },
+    {
+      "q": "Is parking available at the venue?",
+      "a": "Parking details will be shared together with the venue. We also recommend <strong>Bolt or Uber</strong>, especially for the evening reception."
+    },
+    {
+      "q": "Can I take photos and videos?",
+      "a": "We have a professional photography and videography team capturing every moment. During the ceremony itself, we kindly ask guests to keep phones away so everyone can be fully present. After the ceremony, you are free to take as many photos as you like and share them with us on this website, where a photo page opens on the wedding day."
+    },
+    {
+      "q": "Will there be food for dietary restrictions?",
+      "a": "Absolutely. The feast will feature a generous spread of traditional Igbo dishes alongside options for vegetarian, vegan, and gluten-free guests. Please indicate your meal preference when completing your RSVP so we can ensure you are well catered for."
+    },
+    {
+      "q": "What time should I arrive?",
+      "a": "Guests are invited to arrive from <strong>12:00 PM</strong>. The first ceremony events begin at <strong>1:10 PM</strong>. Nigerian time is beautiful — but for this occasion, please do be punctual."
+    },
+    {
+      "q": "I have a question not listed here — who do I contact?",
+      "a": "Reply to any email we have sent you, such as your RSVP confirmation. Your reply comes straight to us, and we are happy to help with anything at all."
+    }
+  ]
+}

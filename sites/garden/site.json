@@ -1,0 +1,49 @@
+{
+  "slug": "garden",
+  "design": "garden",
+  "flowers": "meadow",
+  "url": "https://garden.rsvphub.cc",
+  "languages": ["en"],
+  "couple": { "first": "Florence", "second": "Emeka", "monogram": "F & E" },
+  "event": {
+    "title": "Florence & Emeka's Wedding",
+    "start": "2027-06-12T14:00:00+01:00",
+    "end": "2027-06-12T23:00:00+01:00",
+    "timezone": "Europe/London",
+    "calendarNote": "Ceremony in the walled garden at 2:00 PM. Supper and dancing to follow."
+  },
+  "venue": {
+    "name": null, "address": null, "city": "Bath", "country": "England",
+    "lat": 51.3811, "lon": -2.359, "weather": true
+  },
+  "rsvp": { "deadline": "2027-05-01", "maxGuests": 4, "meals": ["No preference", "Roast chicken", "Vegetarian", "Vegan"] },
+  "unlocks": { "timeline": "2027-05-29", "photos": "2027-06-12" },
+  "access": null,
+  "sections": ["hero", "countdown", "story", "details", "party", "venue", "gallery", "rsvp", "faq"],
+  "pages": [],
+  "illustration": null,
+  "images": {
+    "share": "share.jpg",
+    "icon": "icon.png",
+    "story": [
+      { "src": "arch.jpg", "alt": "Illustration of two chairs under an arch of flowers" },
+      { "src": "jug.jpg", "alt": "Illustration of garden flowers in a striped jug" }
+    ],
+    "gallery": [
+      { "src": "jug.jpg", "alt": "Illustration of garden flowers in a striped jug" },
+      { "src": "meadow.jpg", "alt": "Illustration of poppies and daisies seen from above" },
+      { "src": "arch.jpg", "alt": "Illustration of two chairs under an arch of flowers" },
+      { "src": "cake.jpg", "alt": "Illustration of a wedding cake covered in flowers" }
+    ]
+  },
+  "effects": [],
+  "music": null,
+  "party": {
+    "bride": [{ "name": "Hazel Ward", "role": "moh" }, { "name": "Adaora Nwosu", "role": "bmaid" }],
+    "groom": [{ "name": "Obinna Eze", "role": "best" }, { "name": "Jack Ward", "role": "gman" }]
+  },
+  "gifts": [],
+  "attire": null,
+  "backend": null,
+  "admin": false
+}
