@@ -1,6 +1,6 @@
 import { esc, json } from '../build/lib/html.mjs';
 import { dotMark } from '../template/partials/brand.mjs';
-import { DESIGN_CHOICES, EVENT_TYPES } from './choices.mjs';
+import { CURRENCIES, DESIGN_CHOICES, EVENT_TYPES, SERVICES } from './choices.mjs';
 import { designs } from './designs.mjs';
 import { PRODUCT } from './product.mjs';
 
@@ -44,11 +44,24 @@ const preview = `<div class="try">
   </form>
 </div>`;
 
+const ways = `<section class="ways" id="ways"><h2>Two ways to get yours</h2>
+  <div class="way-list">
+    <article><h3>We make it for you</h3><p>Send us your names, photos and colours. We set everything up and show you before any guest sees it.</p>
+      <p class="when">Opening first</p><a class="btn" href="#join" data-service="done_for_you">Make it for me</a></article>
+    <article><h3>Make it yourself</h3><p>Pick a design, add your own details and change them whenever you like.</p>
+      <p class="when">Coming later. We'll write when it's ready.</p><a class="btn btn-line" href="#join" data-service="self_service">I'll make it myself</a></article>
+  </div>
+  <p class="pay">You'll be able to pay in Nigerian naira or another currency, and you'll see the price before you pay anything.</p></section>`;
+
+const options = (choices) => Object.entries(choices).map(([id, label]) => `<option value="${id}">${label}</option>`).join('');
+
 const waitlistForm = (backend) => `<form id="waitlist" class="form" novalidate>
   <label>Your name<input name="name" autocomplete="name" maxlength="120" required></label>
   <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-  <label>What are you celebrating?<select name="event_type">${Object.entries(EVENT_TYPES).map(([id, label]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
-  <label>Which design do you like?<select name="design"><option value="">Not sure yet</option>${Object.entries(DESIGN_CHOICES).map(([id, label]) => `<option value="${id}">${label}</option>`).join('')}</select></label>
+  <label>What are you celebrating?<select name="event_type">${options(EVENT_TYPES)}</select></label>
+  <label>Which design do you like?<select name="design"><option value="">Not sure yet</option>${options(DESIGN_CHOICES)}</select></label>
+  <label>Who should set it up?<select name="service"><option value="">Not sure yet</option>${options(SERVICES)}</select></label>
+  <label>What would you like to pay in?<select name="pay_in"><option value="">Not sure yet</option>${options(CURRENCIES)}</select></label>
   <label>Event date <small>If you know it</small><input name="event_date" type="date"></label>
   <div class="trap" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off"></div>
   <div class="cf-turnstile" data-sitekey="${esc(backend.turnstileKey)}" data-theme="light"></div>
@@ -90,6 +103,7 @@ export async function createPage({ assets, image, backend }) {
 </section>
 ${await designs(image)}
 <section class="choices"><h2>What you choose</h2><dl>${CHOICES.map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join('')}</dl></section>
+${ways}
 <section class="join" id="join"><div class="join-text">${dotMark}<h2>Be one of the first</h2>
   <p>We're making invitations for a small group first. Tell us about your event and we'll write to you when it's your turn. Joining is free and you're not committing to anything.</p></div>
   <div class="card">${waitlistForm(backend)}</div></section>

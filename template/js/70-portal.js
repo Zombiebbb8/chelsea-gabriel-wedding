@@ -41,45 +41,6 @@ async function initGuestPortal() {
   if ($('attire-order')) openAttire(data);
 }
 
-/* ── Hotels: tier filters, and a map loaded only when it is needed ───── */
-const LEAFLET = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet';
-
-function loadLeaflet() {
-  return new Promise((resolve, reject) => {
-    const css = Object.assign(document.createElement('link'), { rel: 'stylesheet', href: `${LEAFLET}.css` });
-    const js = Object.assign(document.createElement('script'), { src: `${LEAFLET}.js`, onload: resolve, onerror: reject });
-    document.head.append(css, js);
-  });
-}
-
-async function drawHotelMap(el, cards) {
-  const spots = cards.map((c) => ({ name: c.dataset.name, at: [Number(c.dataset.lat), Number(c.dataset.lon)] }))
-    .filter((s) => s.at.every(Number.isFinite));
-  if (!spots.length) { el.remove(); return; }
-  try {
-    await loadLeaflet();
-  } catch {
-    el.remove();
-    return;
-  }
-  const map = L.map(el, { scrollWheelZoom: false }).setView(spots[0].at, 13);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap contributors', maxZoom: 18 }).addTo(map);
-  spots.forEach((s) => L.marker(s.at).addTo(map).bindPopup(document.createTextNode(s.name)));
-  if (spots.length > 1) map.fitBounds(spots.map((s) => s.at), { padding: [30, 30] });
-}
-
-function initHotels() {
-  const grid = $('hotelGrid');
-  if (!grid) return;
-  const cards = [...grid.querySelectorAll('.hotel-card')];
-  if ($('hotels-map')) drawHotelMap($('hotels-map'), cards.filter((c) => c.dataset.lat));
-  const buttons = [...document.querySelectorAll('.hf-btn')];
-  buttons.forEach((button) => button.addEventListener('click', () => {
-    buttons.forEach((b) => b.classList.toggle('active', b === button));
-    cards.forEach((c) => c.classList.toggle('hf-hidden', button.dataset.tier !== 'all' && c.dataset.tier !== button.dataset.tier));
-  }));
-}
-
 /* ── Guest photos (markup comes from guest-auth on the day) ──────────── */
 const MAX_PHOTO_BYTES = 10 * 1024 * 1024;
 

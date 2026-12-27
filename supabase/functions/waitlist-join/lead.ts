@@ -8,6 +8,12 @@ export const EVENT_TYPES = {
 
 export const DESIGNS = { envelope: 'Envelope', owambe: 'Owambe', garden: 'Garden', editorial: 'Editorial', boarding: 'Boarding Pass' } as const;
 
+/** Who sets the invitation up, and what they would like to pay in. */
+export const SERVICES = { done_for_you: 'Make it for me', self_service: "I'll make it myself" } as const;
+export const CURRENCIES = { naira: 'Nigerian naira', other: 'Another currency' } as const;
+
+export type ServiceId = keyof typeof SERVICES;
+export type CurrencyId = keyof typeof CURRENCIES;
 export type DesignId = keyof typeof DESIGNS;
 export type EventType = keyof typeof EVENT_TYPES;
 
@@ -17,6 +23,8 @@ export interface Lead {
   event_type: EventType;
   event_date: string | null;
   design: DesignId | null;
+  service: ServiceId | null;
+  pay_in: CurrencyId | null;
   source: string | null;
 }
 
@@ -42,12 +50,16 @@ export function parseLead(input: unknown): ParsedLead {
   const eventType = text(record.event_type);
   const eventDate = text(record.event_date);
   const design = text(record.design);
+  const service = text(record.service);
+  const payIn = text(record.pay_in);
   const source = text(record.source);
 
   if (!name || name.length > 120) return { ok: false, error: 'Please enter your name.' };
   if (email.length > 254 || !EMAIL.test(email)) return { ok: false, error: 'Please enter a valid email address.' };
   if (!Object.hasOwn(EVENT_TYPES, eventType)) return { ok: false, error: 'Please choose the type of event.' };
   if (design && !Object.hasOwn(DESIGNS, design)) return { ok: false, error: 'Please choose one of the designs.' };
+  if (service && !Object.hasOwn(SERVICES, service)) return { ok: false, error: 'Please choose who should set it up.' };
+  if (payIn && !Object.hasOwn(CURRENCIES, payIn)) return { ok: false, error: 'Please choose what you would like to pay in.' };
   if (eventDate && !isRealDate(eventDate)) return { ok: false, error: 'Please check the event date.' };
 
   return {
@@ -57,6 +69,8 @@ export function parseLead(input: unknown): ParsedLead {
       event_type: eventType as EventType,
       event_date: eventDate || null,
       design: design ? design as DesignId : null,
+      service: service ? service as ServiceId : null,
+      pay_in: payIn ? payIn as CurrencyId : null,
       source: SOURCE.test(source) ? source : null,
     },
   };
@@ -73,6 +87,8 @@ export function ownerEmail(lead: Lead): { subject: string; html: string } {
     ['Event', EVENT_TYPES[lead.event_type]],
     ['Date', lead.event_date ?? 'Not sure yet'],
     ['Design', lead.design ? DESIGNS[lead.design] : 'Not sure yet'],
+    ['Set up by', lead.service ? SERVICES[lead.service] : 'Not sure yet'],
+    ['Pay in', lead.pay_in ? CURRENCIES[lead.pay_in] : 'Not sure yet'],
     ['Came from', lead.source ?? 'Opened the page directly'],
   ];
   const cell = 'padding:10px 14px;border-bottom:1px solid #dfeadb;text-align:left';

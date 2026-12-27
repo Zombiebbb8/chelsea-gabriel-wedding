@@ -100,6 +100,14 @@ main > .designs > article { max-width: none; }
 .choices dl > div { padding: 24px 0; border-top: 1px solid var(--line); }
 dt { font-size: 1.25rem; font-weight: 600; letter-spacing: -.01em; } dd { margin-top: 4px; color: var(--quiet); max-width: 46ch; }
 
+.ways { background: var(--mist); }
+.way-list { display: grid; gap: 40px clamp(32px, 6vw, 88px); margin-top: 44px; }
+.way-list article { display: grid; justify-items: start; align-content: start; gap: 14px; padding-top: 26px; border-top: 3px solid var(--deep); }
+.way-list h3 { font-size: 1.75rem; } .way-list p { max-width: 42ch; color: var(--quiet); }
+.way-list .when { color: var(--ink); font-weight: 500; } .way-list .btn { margin-top: 10px; }
+.btn-line { background: transparent; color: var(--deep); box-shadow: inset 0 0 0 2px var(--deep); } .btn-line:hover { background: var(--deep); color: #fff; }
+.ways > .pay { margin-top: 44px; }
+
 .join { background: var(--deep); color: #fff; display: grid; gap: 48px; }
 .join-text .dot-mark { width: 84px; color: var(--lime); margin-bottom: 28px; }
 .join-text p { margin-top: 20px; max-width: 42ch; color: #dcebd9; }
@@ -116,7 +124,7 @@ dt { font-size: 1.25rem; font-weight: 600; letter-spacing: -.01em; } dd { margin
   .phones { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(var(--edge) * -1); padding: 2px var(--edge); }
   .phones li { flex: 0 0 64vw; scroll-snap-align: center; }
 }
-@media (min-width: 700px) { .choices dl { grid-template-columns: 1fr 1fr; } .try { grid-template-columns: auto minmax(0, 300px); align-items: center; justify-content: center; gap: 44px; } }
+@media (min-width: 700px) { .choices dl, .way-list { grid-template-columns: 1fr 1fr; } .try { grid-template-columns: auto minmax(0, 300px); align-items: center; justify-content: center; gap: 44px; } }
 @media (min-width: 1040px) {
   .design { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 72px; align-items: center; }
   .hero { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding-inline: max(var(--gutter), calc((100vw - 1180px) / 2)) !important; } .hero > * { margin: 0; max-width: none; }

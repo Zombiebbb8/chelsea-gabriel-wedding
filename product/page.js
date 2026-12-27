@@ -48,6 +48,8 @@
     event_type: form.event_type.value,
     event_date: form.event_date.value,
     design: form.design.value,
+    service: form.service.value,
+    pay_in: form.pay_in.value,
     source: new URLSearchParams(location.search).get('from') ?? '',
   });
 
@@ -65,9 +67,12 @@
     }
   }
 
-  document.querySelectorAll('[data-design]').forEach((link) => link.addEventListener('click', () => {
-    form.design.value = link.dataset.design;
-  }));
+  /* A button further up the page fills in the matching question below. */
+  for (const field of ['design', 'service']) {
+    document.querySelectorAll(`[data-${field}]`).forEach((link) => link.addEventListener('click', () => {
+      form.elements[field].value = link.dataset[field];
+    }));
+  }
 
   form.addEventListener('input', (event) => event.target.removeAttribute('aria-invalid'));
   form.addEventListener('submit', async (event) => {

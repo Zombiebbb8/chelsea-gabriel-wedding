@@ -9,3 +9,7 @@ export const EVENT_TYPES = {
 
 /** The designs people can ask for. Also listed in waitlist-join/lead.ts and the waitlist table. */
 export const DESIGN_CHOICES = { envelope: 'Envelope', owambe: 'Owambe', garden: 'Garden', editorial: 'Editorial', boarding: 'Boarding Pass' };
+
+/** Who sets the invitation up, and what they would pay in. Also in waitlist-join/lead.ts and the waitlist table. */
+export const SERVICES = { done_for_you: 'Make it for me', self_service: "I'll make it myself" };
+export const CURRENCIES = { naira: 'Nigerian naira', other: 'Another currency' };

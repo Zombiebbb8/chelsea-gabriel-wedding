@@ -5,9 +5,9 @@ import { existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { build } from '../build/build.mjs';
-import { DESIGN_CHOICES, EVENT_TYPES } from '../product/choices.mjs';
+import { CURRENCIES, DESIGN_CHOICES, EVENT_TYPES, SERVICES } from '../product/choices.mjs';
 import { DESIGNS } from '../template/designs/index.mjs';
-import { DESIGNS as SERVER_DESIGNS, EVENT_TYPES as SERVER_EVENT_TYPES, ownerEmail, parseLead } from '../supabase/functions/waitlist-join/lead.ts';
+import { CURRENCIES as SERVER_CURRENCIES, DESIGNS as SERVER_DESIGNS, SERVICES as SERVER_SERVICES, EVENT_TYPES as SERVER_EVENT_TYPES, ownerEmail, parseLead } from '../supabase/functions/waitlist-join/lead.ts';
 
 let dir;
 const real = () => path.join(dir, 'real');
@@ -184,7 +184,7 @@ test('the product page offers every design, with a working example of each', asy
   }
 });
 
-const signUp = { name: ' Ada  Obi ', email: 'Ada@Mail.com', event_type: 'wedding', event_date: '2028-02-29', design: 'owambe', source: 'chelsea-gabriel' };
+const signUp = { name: ' Ada  Obi ', email: 'Ada@Mail.com', event_type: 'wedding', event_date: '2028-02-29', design: 'owambe', service: 'self_service', pay_in: 'naira', source: 'chelsea-gabriel' };
 
 test('a sign-up is cleaned, and anything unexpected is refused', () => {
   assert.deepEqual(EVENT_TYPES, { ...SERVER_EVENT_TYPES });
@@ -192,9 +192,23 @@ test('a sign-up is cleaned, and anything unexpected is refused', () => {
   assert.equal(parseLead({ ...signUp, event_date: '', source: '<script>' }).lead.source, null);
   assert.equal(parseLead({ ...signUp, design: '' }).lead.design, null);
   for (const bad of [null, 'x', { ...signUp, name: '' }, { ...signUp, name: 'x'.repeat(121) }, { ...signUp, email: 'no' },
-    { ...signUp, email: { a: 1 } }, { ...signUp, event_type: 'toString' }, { ...signUp, design: 'toString' }, { ...signUp, event_date: '2027-02-30' }]) {
+    { ...signUp, email: { a: 1 } }, { ...signUp, event_type: 'toString' }, { ...signUp, design: 'toString' }, { ...signUp, service: 'toString' }, { ...signUp, pay_in: 'toString' }, { ...signUp, event_date: '2027-02-30' }]) {
     assert.equal(parseLead(bad).ok, false, JSON.stringify(bad));
   }
+});
+
+test('people can choose who sets it up and what they pay in, or skip both', async () => {
+  assert.deepEqual(SERVICES, { ...SERVER_SERVICES });
+  assert.deepEqual(CURRENCIES, { ...SERVER_CURRENCIES });
+  const { service, pay_in, ...before } = signUp;
+  const { lead } = parseLead(before); // the page as it was before these questions existed
+  assert.equal(lead.service, null);
+  assert.equal(lead.pay_in, null);
+  const html = await page(real(), 'create');
+  const table = await readFile(new URL('../supabase/migrations/20261227000000_waitlist_service_and_currency.sql', import.meta.url), 'utf8');
+  for (const id of Object.keys(SERVICES)) assert.ok(html.includes(`data-service="${id}"`), id);
+  for (const id of [...Object.keys(SERVICES), ...Object.keys(CURRENCIES)]) assert.ok(html.includes(`<option value="${id}">`) && table.includes(`'${id}'`), id);
+  assert.ok(ownerEmail(parseLead(signUp).lead).html.includes('Nigerian naira'));
 });
 
 test('the owner email cannot be used to inject markup', () => {
